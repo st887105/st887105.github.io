@@ -1,0 +1,95 @@
+﻿
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv='Content-Type' content='text/html; charset=utf-8'>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+        <!-- CDN Style-->
+        <link rel="shortcut icon" type="image/png" href="image/favicon.png"/>
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.3/aos.css" rel="stylesheet">
+        <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js" type='text/javascript'></script>
+    </head>
+    <body>
+        <nav id="login-nav" class="mb-2 navbar navbar-light bg-light">
+            <div class="wrapper">
+
+            </div>
+        </nav>
+        <link href="lib/style.css?v=2" rel="stylesheet">
+        <title>micro:bit 初體驗</title>
+        <div id="wrapper">
+            <header class="wrapper" data-aos="fade-right">
+                <img class="mb-2" src="image/microbit__top.jpg">
+            </header>
+            <div id="content" class="wrapper">
+                            
+                <a href="https://makecode.microbit.org/#editor" target="_blank">
+                    <img style="max-width:300px;" class="float-right mb-2" src="image/microbit_link.png" data-aos="fade-left">
+                </a>
+<a href="https://www.microsoft.com/zh-tw/p/makecode-for-micro-bit/9pjc7sv48lcx?activetab=pivot:overviewtab" target="_blank">
+                    <img style="max-width:240px;" class="float-right mb-2" src="image/microbit_applink.png" data-aos="fade-left">
+                </a>
+                <table class="table table-bordered mb-0" data-aos="zoom-in">
+                    <thead>
+                        <tr>
+                            <th>課程</th>
+                            <th>電子書</th>
+                            <th>成果展示</th>
+                            <th>教學影音</th>
+                            <th>範例檔</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr v-for="book in books">
+                            <td class="text-left">
+                                <font class="header">{{book.title}}</font>{{book.name}}
+                            </td>
+                            <td>
+                                <span v-if="book.ebook.length">
+                                    <span v-if="admin | !book.lock">
+                                        <a :href="book.ebook,book.lock | checkHref" target="_blank"><img src="image/b_ebook.png"></a>
+                                    </span>
+                                    <span v-else>
+                                        <a href="#" data-toggle="modal" data-target="#login-wrapper"><img src="image/b_ebook_vip.png"></a>
+                                    </span>
+                                </span>
+                            </td>
+                            <td>
+                                <a :href="book.show" target="_blank"><img src="image/b_video.png"></a>
+                            </td>
+                            <td>
+                                <span v-if="book.video.length">
+                                    <span v-if="admin | !book.lock">
+                                        <a :href="book.video,book.lock | checkHref" target="_blank"><img src="image/b_video.png"></a>
+                                    </span>
+                                    <span v-else>
+                                        <a href="#" data-toggle="modal" data-target="#login-wrapper"><img src="image/b_video_vip.png"></a>
+                                    </span>
+                                </span>
+                            </td>
+                            <td>
+                                <span v-if="book.download.length">
+                                    <span v-if="admin | !book.lock">
+                                        <a :href="book.download,book.lock | checkHref" target="_blank"><img src="image/b_zip.png"></a>
+                                    </span>
+                                    <span v-else>
+                                        <a href="#" data-toggle="modal" data-target="#login-wrapper"><img src="image/b_zip_vip.png"></a>
+                                    </span>
+                                </span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vue/2.5.17/vue.min.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.3/aos.js"></script>
+            <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+            <script src="lib/init.js?v=3"></script>   
+        </div>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/vue/2.5.17/vue.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.3/aos.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+        <footer>Copyright © 2018 校園文化. All rights reserved</footer>
+    </body>
+</html>
