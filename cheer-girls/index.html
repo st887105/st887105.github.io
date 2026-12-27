@@ -53,12 +53,12 @@ dialog{border:0;padding:0;background:var(--bg);color:var(--ink);border-radius:18
 <p class="sub">在書頁內上下滑動翻閱。若畫面空白或要求登入，請點「另開本冊」並使用已核准的 Google 帳戶。</p>
 <a class="phl" href="https://accounts.google.com/AccountChooser?continue=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F1tRooky0bFKx9vH_WXNWjKSjjAH0awVe9" target="_blank" rel="noopener noreferrer">首次閱讀・申請五冊權限 ↗</a>
 <p class="sub">登入後按「要求存取權」，核准後回到這裡重新整理即可閱讀。</p><button class="btn" id="switchBook">更換信箱</button> <a class="back" href="#history">回到隊史</a></section>
-<section id="v-roster" hidden><h2>各隊名單</h2><p class="sub">依 2022 到 2026 年開季前名單整理，季中異動不一定在內。</p><div class="bar"><input type="search" id="qr" placeholder="搜尋名字、舊名、背號，搜尋所有年份" aria-label="搜尋女孩"><div class="chips" id="cy"></div><div class="chips" id="ct"></div></div><p class="sub" id="photoStatus" role="status"></p><p class="sub" id="nr" aria-live="polite"></p><div id="lr"></div></section>
+<section id="v-roster" hidden><h2>各隊名單</h2><p class="sub">依 2022 到 2026 年開季前名單整理，季中異動不一定在內。外援含港籍，依公開資料整理，歷年未列為外援者暫計本土。</p><div class="bar"><input type="search" id="qr" placeholder="搜尋名字、舊名、背號，搜尋所有年份" aria-label="搜尋女孩"><div class="chips" id="cy"></div><div class="chips" id="ct"></div></div><p class="sub" id="photoStatus" role="status"></p><p class="sub" id="nr" aria-live="polite"></p><div id="lr"></div></section>
 <section id="v-changes" hidden><h2>成員異動</h2><p class="sub">轉隊、身份轉換、改名和離隊。</p><div class="bar"><div class="chips" id="cc"></div></div><div id="lc"></div></section>
 <section id="v-history" hidden><h2>隊史</h2><p class="sub">六隊啦啦隊的前身、改名和重要變化。 <a href="#books" class="readlink">線上圖鑑</a></p><div class="bar"><div class="chips" id="ch"></div></div><div id="lh"></div></section>
 <section id="v-news" hidden><h2>消息</h2><p class="sub">標示「未確認」的內容沒有經過本人或球團證實，請以官方公告為準。</p><div class="bar"><div class="chips" id="cn"></div></div><div id="ln"></div></section>
 </main>
-<footer><div class="w">個人整理，非球團官方網站。名單參考應援女孩全圖鑑，活動與消息來源附在各則內容。熱愛中職女孩<details><summary>更新紀錄</summary>2026/12/27　圖鑑入口新增電子信箱欄位，簡化名單頁。<br>2026/12/27　新增簽名球拍照核對、網路搜尋及本機成功紀錄。<br>2026/12/27　將 2027 年移至年份列首位，更新頁尾署名。<br>2026/12/27　調整隊史連結，新增 2027 年名單籌備頁。<br>2026/12/27　新增五冊站內閱讀、切換年份與全螢幕模式。<br>2026/12/27　新增圖鑑閱讀及權限申請。<br>2026/12/27　補齊 2022 至 2025 年照片，新增 2027 行事曆下載。</details></div></footer>
+<footer><div class="w">個人整理，非球團官方網站。名單參考應援女孩全圖鑑，活動與消息來源附在各則內容。熱愛中職女孩<details><summary>更新紀錄</summary>2026/12/27　名單新增本土與外援統計及個人標示。<br>2026/12/27　圖鑑入口新增電子信箱欄位，簡化名單頁。<br>2026/12/27　新增簽名球拍照核對、網路搜尋及本機成功紀錄。<br>2026/12/27　將 2027 年移至年份列首位，更新頁尾署名。<br>2026/12/27　調整隊史連結，新增 2027 年名單籌備頁。<br>2026/12/27　新增五冊站內閱讀、切換年份與全螢幕模式。<br>2026/12/27　新增圖鑑閱讀及權限申請。<br>2026/12/27　補齊 2022 至 2025 年照片，新增 2027 行事曆下載。</details></div></footer>
 <dialog id="dl" aria-labelledby="dt"><div class="dh"><h2 id="dt"></h2><button class="btn" id="dx">關閉</button></div><div class="db" id="db"></div></dialog>
 <script>
 {const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -76,11 +76,24 @@ function events(){const t=today(),q=$('qe').value.trim();cs('ce',[['up','接下�
  $('le').innerHTML=[...new Set(L.map(e=>e.date))].map(d=>{const[y,m,a]=d.split('-').map(Number);return`<div class="day"><b>${m}/${a}<small>星期${WD[new Date(y,m-1,a).getDay()]}</small></b><div>${L.filter(e=>e.date===d).map(e=>`<div class="ev">${chip(e.team)}${un(e.verified)}<strong>${esc(e.title)}</strong><p>${tm(e)}，${esc(e.venue||e.city||'地點未公布')}</p><details><summary>詳細資料</summary>${e.girls.length?`<p>女孩：${e.girls.map(esc).join('、')}</p>`:''}${e.note?`<p>${esc(e.note)}</p>`:''}<p>來源：${link(e.sourceUrl,e.sourceLabel)}</p></details></div>`).join('')}</div></div>`}).join('')||'<p class="empty">沒有符合的活動。</p>'}
 let PH={};const pk=r=>PH[`${r[0]}|${r[1]}|${r[3]}`];
 const card=(r,p,x)=>pk(r)?`<button class="pc ph" data-p="${p}" style="${st(T[r[1]])}"><img src="${pk(r)}" alt="" loading="lazy"><b>${r[2]?`<i>${esc(r[2])}</i>`:''}${esc(r[3])}</b><span>${x}</span></button>`:`<button class="pc" data-p="${p}" style="${st(T[r[1]])}">${r[2]?`<i>${esc(r[2])}</i>`:'<i class="z">背號未印</i>'}<b>${esc(r[3])}</b><span>${x}</span></button>`;
+// 2026 開季外援參考 https://tsna.com/article/124236 ，另計港籍及歷年成員
+const overseasIds=new Set(["naaa_.y","hee._.tty","le_dahye","bella__aaaaaaaa","sung_eun216","yyyoungggggg","0724.32","leehozeong","minjeong_w_","momoko.k_0105","yuling34","diccc0213","jjubi_jjubi_","doa_1224","kaho_jia1_fan1","hajiwon.22","Beena._s2","s2uhan","0_gwlny","rkouee","nono.cc23","hhhhh_ji","yll_sully29","ayaka_fujimoto17","_chii.s2","jjuya_o0o","wlgus2qh","vanessa_ooi_99","jiayin_ching","_min_go","kapo_4467","lu2ull"]);
+function originLabel(p){
+ if(p.origin==='local')return '本土';
+ if(p.origin==='overseas'||p.r.some(r=>overseasIds.has(r[5])))return '外援';
+ return p.r.some(r=>r[0]<=2026)?'本土':'待核對';
+}
+function originStats(list){
+ const people=[...new Set(list)],n=people.length;
+ const a=people.filter(p=>originLabel(p)==='外援').length;
+ const u=people.filter(p=>originLabel(p)==='待核對').length;
+ return n+' 位｜本土 '+(n-a-u)+' 位・外援 '+a+' 位'+(u?'・待核對 '+u+' 位':'');
+}
 function roster(){const q=$('qr').value.trim();cs('cy',(YS.includes(2027)?[]:[[2027,'2027 年・籌備中']]).concat(YS.map(y=>[y,y+' 年'])),S.y);cs('ct',[['','全部隊伍'],...Object.entries(T).map(([k,v])=>[k,v[0]])],S.t);
  if(!q&&S.y===2027&&!YS.includes(2027)){$('nr').textContent='2027 年名單籌備中，待球團公布並核對後更新。';$('lr').innerHTML=Object.entries(T).filter(([k])=>!S.t||k===S.t).map(([k,v])=>'<p>'+chip(v[0])+'　待核對</p>').join('');return}
- if(q){const L=D.people.map((p,i)=>[p,i]).filter(([p])=>mt(q,p.r.map(r=>[r[2],r[3],r[5],T[r[1]][0]])));$('nr').textContent=`歷年名單中找到 ${L.length} 位`;$('lr').innerHTML=`<div class="gr${Object.keys(PH).length?' g3':''}">${L.map(([p,i])=>card(last(p),i,`${T[last(p)[1]][0]}，${last(p)[0]} 年`)).join('')}</div>`;return}
- const L=[];D.people.forEach((p,i)=>p.r.forEach((r,j)=>{if(r[0]===+S.y&&(!S.t||r[1]===S.t))L.push([r,i,p,j])}));$('nr').textContent=`${S.y} 年共 ${L.length} 位`;
- $('lr').innerHTML=Object.keys(T).filter(t=>L.some(x=>x[0][1]===t)).map(t=>{const a=L.filter(x=>x[0][1]===t).sort((a,b)=>b[0][6]-a[0][6]||(a[0][2]===''?999:+a[0][2])-(b[0][2]===''?999:+b[0][2]));return`<h3>${T[t][0]} <span class="sub">${a.length} 位</span></h3><div class="gr${Object.keys(PH).length?' g3':''}">${a.map(([r,i,p,j])=>{const b=p.r[j-1],g=[r[6]&&'隊長',b&&b[1]!==r[1]&&'轉隊',p.n&&p.n[0]===r[3]&&(!b||b[3]!==r[3])&&'改名',!b&&r[0]>2022&&'新加入'].filter(Boolean).join('、');return card(r,i,`生日 ${bd(r[4])}${g?'，'+g:''}`)}).join('')}</div>`}).join('')||'<p class="empty">2022、2023 年的名單沒有收錄 Wing Stars。</p>'}
+ if(q){const L=D.people.map((p,i)=>[p,i]).filter(([p])=>mt(q,p.r.map(r=>[r[2],r[3],r[5],T[r[1]][0]])));$('nr').textContent=`歷年名單中找到 ${originStats(L.map(x=>x[0]))}`;$('lr').innerHTML=`<div class="gr${Object.keys(PH).length?' g3':''}">${L.map(([p,i])=>card(last(p),i,`${originLabel(p)}・${T[last(p)[1]][0]}，${last(p)[0]} 年`)).join('')}</div>`;return}
+ const L=[];D.people.forEach((p,i)=>p.r.forEach((r,j)=>{if(r[0]===+S.y&&(!S.t||r[1]===S.t))L.push([r,i,p,j])}));$('nr').textContent=`${S.y} 年共 ${originStats(L.map(x=>x[2]))}`;
+ $('lr').innerHTML=Object.keys(T).filter(t=>L.some(x=>x[0][1]===t)).map(t=>{const a=L.filter(x=>x[0][1]===t).sort((a,b)=>b[0][6]-a[0][6]||(a[0][2]===''?999:+a[0][2])-(b[0][2]===''?999:+b[0][2]));return`<h3>${T[t][0]} <span class="sub">${originStats(a.map(x=>x[2]))}</span></h3><div class="gr${Object.keys(PH).length?' g3':''}">${a.map(([r,i,p,j])=>{const b=p.r[j-1],g=[r[6]&&'隊長',b&&b[1]!==r[1]&&'轉隊',p.n&&p.n[0]===r[3]&&(!b||b[3]!==r[3])&&'改名',!b&&r[0]>2022&&'新加入'].filter(Boolean).join('、');return card(r,i,`${originLabel(p)}・生日 ${bd(r[4])}${g?'，'+g:''}`)}).join('')}</div>`}).join('')||'<p class="empty">2022、2023 年的名單沒有收錄 Wing Stars。</p>'}
 const av=u=>u?`<img src="${u}" alt="" loading="lazy">`:'',nk=n=>{const p=D.people.find(p=>p.r.some(r=>r[3]===n||r[3].replace(/[A-Za-z]/g,'')===n));return p&&pk(last(p))};
 function changes(){const P=D.people.map((p,i)=>[p,i]),N=P.filter(([p])=>p.n).map(([p,i])=>[p,i,p.r.find(r=>r[3]===p.n[0])]).sort((a,b)=>b[2][0]-a[2][0]),M=[];for(const[p,i]of P)p.r.forEach((r,j)=>{if(j&&p.r[j-1][1]!==r[1])M.push([p.r[j-1],r,i])});M.sort((a,b)=>b[1][0]-a[1][0]);const L=P.filter(([p])=>p.s&&p.s[0]!=='改任'),A=S.c==='all',on=k=>A||S.c===k,sr=a=>`<p class="sub">來源：${a.map(([l,u])=>link(u,l)).join('、')}</p>`;
  const mv=M.length+D.moves.length;cs('cc',[['mv','轉隊成功 '+mv],['ro','身份轉換 '+D.roles.length],['nm','改名 '+N.length],['lv','離隊 '+L.length],['all','全部']],S.c);
