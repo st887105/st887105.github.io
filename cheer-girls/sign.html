@@ -16,7 +16,7 @@
 <form id="save"><select id="role" required><option value="">選擇身分</option><option>中職球員</option><option>啦啦隊</option></select><input type="text" id="who" required maxlength="60" placeholder="確認的姓名">
 <input type="text" id="team" placeholder="隊伍、背號、年份（選填）"><input type="text" id="source" required placeholder="核對依據，例如親簽、官方連結">
 <button class="hot" id="ok" disabled>確認符合並記錄</button></form><small>沒有照片也可建檔，文字紀錄不參與筆跡比對。每筆自動產生 PNG 圖卡，可點圖下載。只保存在此瀏覽器，清除網站資料會遺失。</small><div role="status" id="status"></div></section>
-<section><h2 id="count">成功紀錄</h2><button id="backup">下載紀錄與縮圖備份</button><div id="log"></div></section>熱愛中職女孩<details><summary>更新紀錄</summary>2026/12/27　支援直接輸入及自動產生 PNG 紀錄圖。</details>
+<section><h2 id="count">成功紀錄</h2><button id="backup">下載紀錄與縮圖備份</button><div id="log"></div></section>熱愛中職女孩
 <script>
 const $=s=>document.getElementById(s),c=$('photo'),ctx=c.getContext('2d',{willReadFrequently:true}),db=indexedDB.open('cheer-sign-v1',1)
 let rows=[],pic,vec,start,ready=false
