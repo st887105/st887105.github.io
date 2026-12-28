@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>韓籍啦啦隊應援年表｜中職六隊</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1220px;padding:22px 4%;background:#faf7f8;color:#261d30;font:16px/1.6 system-ui,sans-serif}a,small{color:#aa1049;font-weight:700}a{text-decoration:none}header{display:flex;justify-content:space-between;margin-bottom:28px}h1{font-size:clamp(25px,5vw,40px);margin:4px 0;letter-spacing:.03em}p{font-size:14px;color:#695c6a;margin:6px 0 15px}input,button,select{font:inherit;border:1px solid #ded7dc;border-radius:10px;background:white;padding:8px 12px;color:inherit;max-width:100%}button{cursor:pointer}button[aria-pressed=true]{background:#a8114a;color:white}nav,form{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}input{flex:1;min-width:145px}section{overflow:auto;max-height:67vh;border:1px solid #e8dfe4;border-radius:14px;background:white}table{border-spacing:0;width:100%;text-align:center;font-size:14px}td,th{border-bottom:1px solid #efe9ed;border-right:1px solid #efe9ed;padding:4px;min-width:105px;height:46px}th{background:#fff9fb;position:sticky;top:0;z-index:2}tbody th,thead th:first-child{left:0;min-width:56px;z-index:1}thead th:first-child{z-index:3}tbody th{top:auto}b{display:block;border-radius:6px;padding:5px 2px;margin:2px 0}b.kr{background:#f1f2f7;color:#383a51;border-left:4px solid var(--c)}b.tw{background:var(--c);color:white}strong{display:block;margin:18px 0 6px}small{letter-spacing:.1em}td{color:#dfd9dd}footer{font-size:13px;color:#695c6a;margin-top:20px}
+</style>
+<header><a href="./#history">← 隊史</a><a href="./#roster">各隊名單 ↗</a></header>
+<small>CPBL × KBO　2015 – 2026</small><h1>韓籍啦啦隊應援年表</h1>
+<p>按 2026 年中職球隊篩選，查看每位成員歷年在臺灣與韓國的棒球應援紀錄。</p>
+<nav aria-label="2026 中職球隊"></nav>
+<form><input aria-label="搜尋姓名或歷年球隊" type="search" placeholder="搜尋姓名或歷年球隊，例如起亞虎"><select aria-label="年份"><option value="">全年份</option></select><button type="reset">重設</button></form>
+<strong></strong><p>實色為中職，淺色為韓職。同年有多隊時會分列，左右滑動可看更多成員。</p>
+<section tabindex="0" aria-label="應援年表"></section>
+<footer>依 @metaballball「2026 CPBL 韓籍啦啦隊」三張圖整理，尚未逐筆經球團核實。按色塊涵蓋的年度記錄，包含部分球季。同年列出多隊可能是轉隊或跨聯盟應援。空白表示圖中未列。人數僅計本圖收錄成員。</footer>
+<script>
+const teams='樂天桃猿 台鋼雄鷹 富邦悍將 統一獅 味全龍 中信兄弟 LG雙子 韓華鷹 起亞虎 NC恐龍 斗山熊 耐克森英雄 樂天巨人 SSG登陸者 培證英雄 三星獅'.split(' ')
+const colors='871b3b 006349 075ba2 ad4800 bc2230 ffd323 c91257 ed661d c71938 ae9378 191832 721010 00305e e92631 81243a 0067ad'.split(' ')
+// 每段為球隊代號、起年、迄年
+const people=`禹洙漢 G2121 H2326 A2526
+河智媛 G1721 H2326 A2526
+廉世彬 I2324 J2525 A2526
+高佳彬 K2123 I2426 A2626
+金佳垠 J2425 A2626
+安芝儇 L1718 M1922 B2326 N2526
+朴旻曙 O2123 B2426
+李雅英 M1515 I2021 J2223 C2426
+李珠珢 I2424 G2525 C2526
+南珉貞 P2022 C2426
+李晧禎 P2122 M2323 C2424 M2525 C2626
+朴星垠 K2122 I2326 C2626
+趙娟週 H1818 H2021 M2123 D2426 N2525
+安惠志 K2326 D2526
+文慧真 K2226 D2526
+李多慧 I1922 A2323 E2426
+金娜妍 M2021 J2223 H2425 J2626 E2526
+權喜原 K2525 E2526
+邊荷律 O1919 I2223 F2426
+金渡兒 N1926 F2526
+朴善珠 M2021 J2223 F2526`.split('\n').map(line=>{
+ const [name,...codes]=line.split(' ')
+ const rows=codes.map(c=>[c.charCodeAt(0)-65,2000+Number(c.slice(1,3)),2000+Number(c.slice(3))])
+ return {name,rows,team:rows.find(([t,a,b])=>t<6&&b===2026)[0]}
+})
+const el=s=>document.querySelector(s), years=Array.from({length:12},(_,i)=>2026-i)
+years.forEach(y=>el('select').add(new Option(y,y)))
+let group=-1
+function draw(){
+ const q=el('input').value.trim().replaceAll('臺','台').toLowerCase(),year=+el('select').value
+ const ys=years.filter(y=>!year||year===y)
+ const active=({rows},y)=>rows.filter(([t,a,b])=>a<=y&&y<=b)
+ const list=people.filter(p=>(group<0||group===p.team)&&ys.some(y=>active(p,y).some(([t])=>p.name.includes(q)||teams[t].toLowerCase().includes(q))))
+ el('nav').innerHTML=['全部',...teams.slice(0,6)].map((n,i)=>'<button aria-pressed="'+(group===i-1)+'" data-id="'+(i-1)+'">'+n+' '+people.filter(p=>!i||p.team===i-1).length+'</button>').join('')
+ el('strong').textContent='符合條件 '+list.length+' 人'
+ el('section').innerHTML=list.length?'<table><thead><tr><th>年度</th>'+list.map(p=>'<th>'+p.name+'</th>').join('')+'</tr></thead><tbody>'+ys.map(y=>'<tr><th>'+y+'</th>'+list.map(p=>'<td>'+ (active(p,y).map(([t])=>'<b class="'+(t<6?'tw':'kr')+'" style="--c:#'+colors[t]+(t===5?';color:#241900':'')+'">'+teams[t]+'</b>').join('')||'·')+'</td>').join('')+'</tr>').join('')+'</tbody></table>':'<p>　查無紀錄，請改用其他關鍵字或重設。</p>'
+ el('section').scrollTo(0,0)
+}
+el('nav').onclick=e=>{if(e.target.matches('button')){group=+e.target.dataset.id;draw()}}
+el('form').oninput=draw
+el('form').onsubmit=e=>e.preventDefault()
+el('form').onreset=()=>{group=-1;setTimeout(draw)}
+draw()
+</script></html>
