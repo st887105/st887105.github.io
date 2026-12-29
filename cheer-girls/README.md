@@ -4,6 +4,8 @@
 
 ## 2026-12-29 更新
 
+- 公開頁曾載到前一日資料。資料請求依臺灣日期區分快取並重新驗證，行事曆下載連結帶入賽程查核日期。
+
 - [獵鷹鳳山主場](https://ticket-tsgghosthawks.tsgsports.tw/info/Tickets)更正 1/9、10、23、24 場館與時間，補上 [1/6 東超](https://ticket-tsgghosthawks.tsgsports.tw/info/EASL)。開賽時間不代表應援班表。
 - [CHEERLAND](https://www.stancave.com/en/pages/cl) 2/27 至 3/1 的 37 位首波陣容以 eventSeries 共用。活動可搜尋姓名，單日 girls 僅收錄已確認當日出席者。座位票不含簽名合照。
 - 12/31 [新北](https://www.ntpc.gov.tw/ch/home.jsp?dataserno=7aa579108272cc9fcd9a906f477d270f&id=e8ca970cde5c00e1)與[宜蘭](https://yilan.e-land.gov.tw/News_Content.aspx?n=18782&s=414731&sms=16125)改採官方公告。原來源、場地及時間保留在 revisions。
