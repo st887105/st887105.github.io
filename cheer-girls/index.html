@@ -40,7 +40,7 @@ dialog{border:0;padding:0;background:var(--bg);color:var(--ink);border-radius:18
 .phl{display:flex;align-items:center;justify-content:center;min-height:48px;margin:16px 0 6px;padding:0 20px;border-radius:12px;background:#c2155c;color:#fff;font-weight:700;text-decoration:none}.phl[hidden],.pk[hidden]{display:none}@media(min-width:700px){.phl{display:inline-flex}}.sn{grid-template-columns:190px minmax(0,1fr)}@media(max-width:560px){.sn{grid-template-columns:1fr}}@media(max-width:1080px){#burger{display:block}nav{display:none;position:absolute;inset:100% 0 auto;background:var(--hot);padding:8px 16px 16px;flex-direction:column;border-top:1px solid #ffffff50}nav.open{display:flex}nav a{font-size:18px}}.pc.ph img{object-fit:cover;box-sizing:content-box} .pc.ph b{overflow-wrap:anywhere} .readlink,.shelf a:not(.phl),#v-books>a{color:var(--hot);font-weight:700}.readlink{display:inline-block;font-size:14px;font-weight:400;color:inherit;text-underline-offset:3px;padding:5px 2px}.shelf{max-width:650px;border:1px solid #ead4de;border-radius:18px;background:#fff7fa;padding:20px;margin:20px 0}.shelf h3,.shelf p{margin:0}.shelf ol{padding-left:23px;line-height:1.65}.shelf li{margin-bottom:10px}.shelf .phl{margin:8px 0 20px}nav.open{max-height:78vh;overflow:auto}.bookYears,.bookTools{display:flex;gap:5px;align-items:center;margin:12px 0}.bookYears button,.bookTools button,.bookTools a{min-height:42px;border-radius:12px;border:1px solid #e3c8d3;background:white;color:#870944;font:inherit;font-size:14px;padding:6px;cursor:pointer}.bookYears button{flex:1;font-weight:bold}.bookYears button[aria-pressed=true]{background:var(--hot);color:white}.bookTools strong{margin-right:auto;font-size:15px}.bookTools a{display:flex;align-items:center;text-decoration:none}#onlineBook{display:block;width:100%;height:68vh;height:68dvh;border:0;background:#303038;border-radius:12px}#bookPanel:fullscreen iframe{height:100%}#v-books.wide{position:fixed;inset:0;z-index:9999;background:white;padding:8px;overflow:auto}#v-books.wide>:not(.bookTools):not(#bookPanel){display:none}#v-books.wide iframe{height:calc(100dvh - 90px)}#photoStatus:empty,#v-books.locked>:not(h2):not(form):not(.back),#bookGate[hidden]{display:none}#emailBook{display:block;width:100%;font:inherit;padding:12px;border:1px solid #cda5b6;border-radius:10px;margin:10px 0}#bookGate button{font:inherit;cursor:pointer;border:0}</style>
 </head>
 <body>
-<header><div class="w"><h1>中職啦啦隊照片版</h1><nav id="nav" aria-label="主選單"><a href="#events">活動</a><a href="#season">2027 賽程</a><a href="#roster">各隊名單</a><a href="sign.html">簽名球核對</a><a href="#changes">成員異動</a><a href="#history">隊史</a><a href="#news">消息</a></nav><button id="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="nav"><svg width="22" height="18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 2h18M2 9h18M2 16h18"/></svg></button></div></header>
+<header><div class="w"><h1>中職啦啦隊照片版</h1><nav id="nav" aria-label="主選單"><a href="#events">活動</a><a href="#season">2027 賽程</a><a href="#roster">各隊名單</a><a href="sign.html">簽名球核對</a><a href="#labels">標籤</a><a href="#changes">成員異動</a><a href="#history">隊史</a><a href="#news">消息</a></nav><button id="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="nav"><svg width="22" height="18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 2h18M2 9h18M2 16h18"/></svg></button></div></header>
 <section id="hero"><div class="w" id="hb"></div></section>
 <main class="w">
 <section id="v-events"><h2>活動</h2><p class="sub" id="ue"></p><div class="bar"><input type="search" id="qe" placeholder="搜尋女孩、活動、地點" aria-label="搜尋活動"><div class="chips" id="ce"></div></div><div id="le"><p class="empty">資料載入中</p></div></section>
@@ -58,7 +58,8 @@ dialog{border:0;padding:0;background:var(--bg);color:var(--ink);border-radius:18
 <section id="v-history" hidden><h2>隊史</h2><p class="sub">六隊啦啦隊的前身、改名和重要變化。 <a href="#books" class="readlink">線上圖鑑</a>　<a class="readlink" href="korea.html">韓籍啦啦隊應援年表</a></p><div class="bar"><div class="chips" id="ch"></div></div><div id="lh"></div></section>
 <section id="v-news" hidden><h2>消息</h2><p class="sub">標示「未確認」的內容沒有經過本人或球團證實，請以官方公告為準。</p><div class="bar"><div class="chips" id="cn"></div></div><div id="ln"></div></section>
 <p class="sub" style="margin-top:20px">個人整理，非球團官方網站。名單參考應援女孩全圖鑑，活動與消息來源附在各則內容。</p>
-</main>
+<section id="v-labels" hidden><h2>簽名球標籤</h2><p class="sub">從「各隊名單」點選女孩，再點年份照片即可帶入人像。也可以直接上傳照片。　<a class="readlink" href="/signature-label-studio/" target="_blank" rel="noopener">另開產生器</a></p>
+<iframe id="studio" title="簽名球收藏標籤產生器" style="width:100%;height:80dvh;border:0"></iframe></section></main>
 <footer><div class="w">熱愛中職女孩</div></footer>
 <dialog id="dl" aria-labelledby="dt"><div class="dh"><h2 id="dt"></h2><button class="btn" id="dx">關閉</button></div><div class="db" id="db"></div></dialog>
 <script>
@@ -66,7 +67,7 @@ dialog{border:0;padding:0;background:var(--bg);color:var(--ink);border-radius:18
 const T={RG:['樂天女孩','#8b1236','#fff'],PS:['Passion Sisters','#ffd21f','#2b0a1b'],UG:['Uni-Girls','#f58220','#2b0a1b'],FA:['Fubon Angels','#0b5cad','#fff'],DB:['Dragon Beauties','#d92231','#fff'],WS:['Wing Stars','#0b6040','#fff']},NM=Object.fromEntries(Object.values(T).map(v=>[v[0],v]));NM['Rhino Angels']=['Rhino Angels','#5b3a8c','#fff'];NM['Pilots Crew']=['Pilots Crew','#4b2a86','#fff'];
 const st=v=>`--c:${v[1]};--k:${v[2]}`,chip=n=>{const v=NM[n]||[n,'#73495d','#fff'];return`<span class="team" style="${st(v)}">${esc(n)}</span>`},un=v=>v?` <span class="tag">${esc(v)}</span>`:'';
 const link=(u,l)=>/^https:\/\//.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l||'來源')}</a>`:esc(l||'');
-const V=['books','events','season','roster','changes','history','news'],S={y:2026,t:'',e:'up',n:'',h:'',c:'mv'};let D,YS=[];const last=p=>p.r[p.r.length-1],bd=b=>b?+b.slice(0,2)+'/'+ +b.slice(2):'未知',WD='日一二三四五六';
+const V=['labels','books','events','season','roster','changes','history','news'],S={y:2026,t:'',e:'up',n:'',h:'',c:'mv'};let D,YS=[];const last=p=>p.r[p.r.length-1],bd=b=>b?+b.slice(0,2)+'/'+ +b.slice(2):'未知',WD='日一二三四五六';
 const today=()=>{const d=new Date();return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const cs=(id,a,cur)=>{const x=$(id).scrollLeft;$(id).innerHTML=a.map(([k,l])=>`<button class="chip" data-k="${esc(k)}" aria-pressed="${String(k)===String(cur)}">${esc(l)}</button>`).join('');$(id).scrollLeft=x};
 const src=k=>!k?'':k.startsWith('b:')?`（${k.slice(2,6)} 年圖鑑隊伍介紹）`:link(D.src[k][1],D.src[k][0]);
@@ -110,7 +111,14 @@ function season(){const t=today().slice(5),y=today().slice(0,4),md=x=>+x.slice(0
  +`<h3>各隊主題日</h3><p>2027 年已收錄 ${D.themes.reduce((s,h)=>s+h.y27.length,0)} 筆。點選球團查看資料，2026 年活動僅供參考。</p><p class="sub">依據：${sr(D.themesrc[1])}</p>`
  +D.themes.map(h=>`<details class="y"><summary>${esc(h.b)} ${chip(T[h.t][0])}</summary>${h.y27.length?`<p><b>2027 年</b></p><ul>${h.y27.map(([d,n])=>`<li>${esc(d)}　${esc(n)}</li>`).join('')}</ul>`:'<p><b>2027 年：</b>尚未收錄。</p>'}<p><b>2026 年舉辦過的（參考用，不是 2027 年日期）</b></p><ul>${h.y26.map(([d,n,g])=>`<li>${esc(d)}　${esc(n)}${g?' <span class="tag">女孩主題</span>':''}</li>`).join('')}</ul></details>`).join('')+`<p class="sub" style="margin-top:12px">2026 年主題日來源：${sr(D.themesrc[0])}</p>`}
 function news(){cs('cn',[['','全部'],['ok','一般消息'],['un','未確認']],S.n);$('ln').innerHTML=D.news.filter(n=>!S.n||(S.n==='un')===(n.verified==='未確認')).map(n=>`<article class="nw"><span class="sub">${n.date.replaceAll('-','/')}</span> ${chip(n.team)}${un(n.verified)}<strong>${esc(n.title)}</strong><p>${esc(n.summary)}</p><p class="sub">來源：${link(n.sourceUrl,n.sourceLabel)}</p>${n.more.length?`<details><summary>另外 ${n.more.length} 則相關消息</summary>${n.more.map(m=>`<div class="x"><b>${esc(m.title)}</b>${un(m.verified)}<p>${esc(m.summary)}</p><p class="sub">來源：${link(m.sourceUrl,m.sourceLabel)}</p></div>`).join('')}</details>`:''}</article>`).join('')}
-function person(i){currentPerson=i;const p=D.people[i],l=last(p);$('dt').textContent=l[3];$('db').innerHTML=`<p>${chip(T[l[1]][0])} 生日 ${bd(l[4])}${l[5]?`，IG：${esc(l[5])}`:''}</p>${p.n?`<p><span class="tag">改名</span> ${esc(p.n[1])} → ${esc(p.n[0])}<br><span class="sub">依據：${esc(p.n[2])}</span> ${src(p.n[3])}</p>`:''}${p.s?`<p><span class="tag${p.s[0]==='離隊'?'':' o'}">${p.s[0]}</span> ${esc(p.s[1])} ${src(p.s[2])}</p>`:''}<div>${[...p.r].reverse().map(r=>`<div class="tl${pk(r)?' p3':''}"><b>${r[0]}</b>${pk(r)?`<img src="${pk(r)}" alt="${esc(r[3])} ${r[0]} 年">`:''}<span>${esc(r[3])}${r[2]?' #'+esc(r[2]):''}</span>${chip(T[r[1]][0])}</div>`).join('')}</div>`;$('dl').showModal();$('dl').scrollTop=0}
+function person(i){currentPerson=i;const p=D.people[i],l=last(p);$('dt').textContent=l[3];$('db').innerHTML=`<p>${chip(T[l[1]][0])} 生日 ${bd(l[4])}${l[5]?`，IG：${esc(l[5])}`:''}</p>${p.n?`<p><span class="tag">改名</span> ${esc(p.n[1])} → ${esc(p.n[0])}<br><span class="sub">依據：${esc(p.n[2])}</span> ${src(p.n[3])}</p>`:''}${p.s?`<p><span class="tag${p.s[0]==='離隊'?'':' o'}">${p.s[0]}</span> ${esc(p.s[1])} ${src(p.s[2])}</p>`:''}<div>${[...p.r].reverse().map(r=>`<div class="tl${pk(r)?' p3':''}"><b>${r[0]}</b>${pk(r)?`<img tabindex="0" role="button" title="放入標籤" src="${pk(r)}" alt="將 ${esc(r[3])} ${r[0]} 年照片放入標籤">`:''}<span>${esc(r[3])}${r[2]?' #'+esc(r[2]):''}</span>${chip(T[r[1]][0])}</div>`).join('')}</div>`;const pics=$('db').querySelectorAll('img[role=button]');
+if(pics.length)$('db').insertAdjacentHTML('afterbegin','<p class="sub">點年份照片，把人像放進簽名球標籤。</p>');
+pics.forEach(pic=>{
+ pic.style.cursor='pointer';
+ pic.onclick=()=>{$('dl').close();pendingPhoto=pic.src;location.hash='labels';deliverPhoto()};
+ pic.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();pic.click()}};
+});
+$('dl').showModal();$('dl').scrollTop=0}
 const vols=[...document.querySelectorAll('[data-volume]')];
 let account='';
 function lockBooks(){
@@ -134,7 +142,16 @@ vols.forEach(b=>b.onclick=()=>readVolume(b));
 function wideBook(on){$('v-books').classList.toggle('wide',on);$('expandBook').textContent=on?'退出全螢幕':'全螢幕'}
 $('expandBook').onclick=()=>wideBook(!$('v-books').classList.contains('wide'));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')wideBook(false)});
-function show(){const h=location.hash.slice(1),v=V.includes(h)?h:'roster';for(const x of V)$('v-'+x).hidden=x!==v;if(v!=='books')lockBooks();$('hero').hidden=v!=='events';document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));$('nav').classList.remove('open');$('burger').setAttribute('aria-expanded',false)}
+let pendingPhoto='';
+function deliverPhoto(){
+ const frame=$('studio');
+ if(pendingPhoto&&frame.contentWindow?.setLabelPhoto){
+   frame.contentWindow.setLabelPhoto(pendingPhoto);
+   pendingPhoto='';
+ }
+}
+$('studio').addEventListener('load',deliverPhoto);
+function show(){const h=location.hash.slice(1),v=V.includes(h)?h:'roster';for(const x of V)$('v-'+x).hidden=x!==v;if(v==='labels'&&!$('studio').hasAttribute('src'))$('studio').src='/signature-label-studio/?v=1.14.0';if(v!=='books')lockBooks();$('hero').hidden=v!=='events';document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));$('nav').classList.remove('open');$('burger').setAttribute('aria-expanded',false)}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(e.target===$('dl'))return $('dl').close();if(!b)return;const d=b.dataset;if(d.p)person(+d.p);else if('k' in d){const i=b.parentNode.id;if(i==='ce'){S.e=d.k;events()}else if(i==='cc'){S.c=d.k;changes()}else if(i==='ch'){S.h=d.k;hist()}else if(i==='cn'){S.n=d.k;news()}else{if(i==='cy')S.y=+d.k;else S.t=d.k;$('qr').value='';roster()}}else if(b.id==='dx')$('dl').close();else if(b.id==='burger')b.setAttribute('aria-expanded',$('nav').classList.toggle('open'))});
 $('qe').oninput=()=>D&&events();$('qr').oninput=()=>D&&roster();addEventListener('hashchange',()=>{show();scrollTo(0,0)});show();
 const missing=[];
