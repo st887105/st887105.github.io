@@ -53,12 +53,12 @@ dialog{border:0;padding:0;background:var(--bg);color:var(--ink);border-radius:18
 <p class="sub">在書頁內上下滑動翻閱。若畫面空白或要求登入，請點「另開本冊」並使用已核准的 Google 帳戶。</p>
 <a class="phl" href="https://accounts.google.com/AccountChooser?continue=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F1tRooky0bFKx9vH_WXNWjKSjjAH0awVe9" target="_blank" rel="noopener noreferrer">首次閱讀・申請五冊權限 ↗</a>
 <p class="sub">登入後按「要求存取權」，核准後回到這裡重新整理即可閱讀。</p><button class="btn" id="switchBook">更換信箱</button> <a class="back" href="#history">回到隊史</a></section>
-<section id="v-roster" hidden><h2>各隊名單</h2><p class="sub">依 2022 到 2026 年開季前名單整理，季中異動不一定在內。外援含港籍，依公開資料整理，歷年未列為外援者暫計本土。 <a class="readlink" href="korea.html">韓籍啦啦隊應援年表</a></p><div class="bar"><input type="search" id="qr" placeholder="搜尋名字、舊名、背號，搜尋所有年份" aria-label="搜尋女孩"><div class="chips" id="cy"></div><div class="chips" id="ct"></div></div><p class="sub" id="photoStatus" role="status"></p><p class="sub" id="nr" aria-live="polite"></p><div id="lr"></div></section>
+<section id="v-roster" hidden><h2>各隊名單</h2><p class="sub">點照片製作標籤，點姓名查看歷年資料。依 2022 到 2026 年開季前名單整理，季中異動不一定在內。外援含港籍，依公開資料整理，歷年未列為外援者暫計本土。 <a class="readlink" href="korea.html">韓籍啦啦隊應援年表</a></p><div class="bar"><input type="search" id="qr" placeholder="搜尋名字、舊名、背號，搜尋所有年份" aria-label="搜尋女孩"><div class="chips" id="cy"></div><div class="chips" id="ct"></div></div><p class="sub" id="photoStatus" role="status"></p><p class="sub" id="nr" aria-live="polite"></p><div id="lr"></div></section>
 <section id="v-changes" hidden><h2>成員異動</h2><p class="sub">轉隊、身份轉換、改名和離隊。</p><div class="bar"><div class="chips" id="cc"></div></div><div id="lc"></div></section>
 <section id="v-history" hidden><h2>隊史</h2><p class="sub">六隊啦啦隊的前身、改名和重要變化。 <a href="#books" class="readlink">線上圖鑑</a>　<a class="readlink" href="korea.html">韓籍啦啦隊應援年表</a></p><div class="bar"><div class="chips" id="ch"></div></div><div id="lh"></div></section>
 <section id="v-news" hidden><h2>消息</h2><p class="sub">標示「未確認」的內容沒有經過本人或球團證實，請以官方公告為準。</p><div class="bar"><div class="chips" id="cn"></div></div><div id="ln"></div></section>
 <p class="sub" style="margin-top:20px">個人整理，非球團官方網站。名單參考應援女孩全圖鑑，活動與消息來源附在各則內容。</p>
-<section id="v-labels" hidden><h2>簽名球標籤</h2><p class="sub">從「各隊名單」點選女孩，再點年份照片即可帶入人像。也可以直接上傳照片。　<a class="readlink" href="/signature-label-studio/" target="_blank" rel="noopener">另開產生器</a></p>
+<section id="v-labels" hidden><h2>簽名球標籤</h2><p class="sub">點選名單照片或搜尋女孩，自動帶入該年度資料並去背。也可以直接上傳照片。　<a class="readlink" href="/signature-label-studio/" target="_blank" rel="noopener">另開產生器</a></p>
 <iframe id="studio" title="簽名球收藏標籤產生器" style="width:100%;height:80dvh;border:0"></iframe></section></main>
 <footer><div class="w">熱愛中職女孩</div></footer>
 <dialog id="dl" aria-labelledby="dt"><div class="dh"><h2 id="dt"></h2><button class="btn" id="dx">關閉</button></div><div class="db" id="db"></div></dialog>
@@ -77,7 +77,7 @@ function events(){const t=today(),q=$('qe').value.trim();cs('ce',[['up','接下�
  const L=D.events.filter(e=>(S.e==='past'?e.date<t:e.date>=t&&(S.e==='up'||e.team===S.e))&&(!q||mt(q,e.title,e.girls,D.eventSeries?.[e.series]?.girls||[],e.venue,e.city,e.team,e.note)));if(S.e==='past')L.reverse();
  $('le').innerHTML=[...new Set(L.map(e=>e.date))].map(d=>{const[y,m,a]=d.split('-').map(Number);return`<div class="day"><b>${m}/${a}<small>星期${WD[new Date(y,m-1,a).getDay()]}</small></b><div>${L.filter(e=>e.date===d).map(e=>`<div class="ev">${chip(e.team)}${un(e.verified)}<strong>${esc(e.title)}</strong>${e.series?'<p class="sub">全期名單可搜尋，個別場次請查班表。</p>':''}<p>${tm(e)}，${esc(e.venue||e.city||'地點未公布')}</p><details><summary>詳細資料</summary>${D.eventSeries?.[e.series]?`<p><b>首波整體陣容（${D.eventSeries[e.series].girls.length} 位）</b>，各日出席另依班表確認。</p><p>${D.eventSeries[e.series].girls.map(esc).join('、')}</p>`:''}${e.girls.length?`<p>女孩：${e.girls.map(esc).join('、')}</p>`:''}${e.note?`<p>${esc(e.note)}</p>`:''}<p>來源：${link(e.sourceUrl,e.sourceLabel)}${e.gameUrl?'、'+link(e.gameUrl,'聯盟賽程'):''}</p></details></div>`).join('')}</div></div>`}).join('')||'<p class="empty">沒有符合的活動。</p>'}
 let PH={};const pk=r=>PH[`${r[0]}|${r[1]}|${r[3]}`];
-const card=(r,p,x)=>pk(r)?`<button class="pc ph" data-p="${p}" style="${st(T[r[1]])}"><img src="${pk(r)}" alt="" loading="lazy"><b>${r[2]?`<i>${esc(r[2])}</i>`:''}${esc(r[3])}</b><span>${x}</span></button>`:`<button class="pc" data-p="${p}" style="${st(T[r[1]])}">${r[2]?`<i>${esc(r[2])}</i>`:'<i class="z">背號未印</i>'}<b>${esc(r[3])}</b><span>${x}</span></button>`;
+const card=(r,p,x)=>pk(r)?`<button class="pc ph" data-p="${p}" style="${st(T[r[1]])}"><img data-row="${D.people[p].r.indexOf(r)}" title="製作該年度標籤" src="${pk(r)}" alt="" loading="lazy"><b>${r[2]?`<i>${esc(r[2])}</i>`:''}${esc(r[3])}</b><span>${x}</span></button>`:`<button class="pc" data-p="${p}" style="${st(T[r[1]])}">${r[2]?`<i>${esc(r[2])}</i>`:'<i class="z">背號未印</i>'}<b>${esc(r[3])}</b><span>${x}</span></button>`;
 // 2026 開季外援參考 https://tsna.com/article/124236 ，另計港籍及歷年成員
 const overseasIds=new Set(["naaa_.y","hee._.tty","le_dahye","bella__aaaaaaaa","sung_eun216","yyyoungggggg","0724.32","leehozeong","minjeong_w_","momoko.k_0105","yuling34","diccc0213","jjubi_jjubi_","doa_1224","kaho_jia1_fan1","hajiwon.22","Beena._s2","s2uhan","0_gwlny","rkouee","nono.cc23","hhhhh_ji","yll_sully29","ayaka_fujimoto17","_chii.s2","jjuya_o0o","wlgus2qh","vanessa_ooi_99","jiayin_ching","_min_go","kapo_4467","lu2ull"]);
 function originLabel(p){
@@ -112,10 +112,10 @@ function season(){const t=today().slice(5),y=today().slice(0,4),md=x=>+x.slice(0
  +D.themes.map(h=>`<details class="y"><summary>${esc(h.b)} ${chip(T[h.t][0])}</summary>${h.y27.length?`<p><b>2027 年</b></p><ul>${h.y27.map(([d,n])=>`<li>${esc(d)}　${esc(n)}</li>`).join('')}</ul>`:'<p><b>2027 年：</b>尚未收錄。</p>'}<p><b>2026 年舉辦過的（參考用，不是 2027 年日期）</b></p><ul>${h.y26.map(([d,n,g])=>`<li>${esc(d)}　${esc(n)}${g?' <span class="tag">女孩主題</span>':''}</li>`).join('')}</ul></details>`).join('')+`<p class="sub" style="margin-top:12px">2026 年主題日來源：${sr(D.themesrc[0])}</p>`}
 function news(){cs('cn',[['','全部'],['ok','一般消息'],['un','未確認']],S.n);$('ln').innerHTML=D.news.filter(n=>!S.n||(S.n==='un')===(n.verified==='未確認')).map(n=>`<article class="nw"><span class="sub">${n.date.replaceAll('-','/')}</span> ${chip(n.team)}${un(n.verified)}<strong>${esc(n.title)}</strong><p>${esc(n.summary)}</p><p class="sub">來源：${link(n.sourceUrl,n.sourceLabel)}</p>${n.more.length?`<details><summary>另外 ${n.more.length} 則相關消息</summary>${n.more.map(m=>`<div class="x"><b>${esc(m.title)}</b>${un(m.verified)}<p>${esc(m.summary)}</p><p class="sub">來源：${link(m.sourceUrl,m.sourceLabel)}</p></div>`).join('')}</details>`:''}</article>`).join('')}
 function person(i){currentPerson=i;const p=D.people[i],l=last(p);$('dt').textContent=l[3];$('db').innerHTML=`<p>${chip(T[l[1]][0])} 生日 ${bd(l[4])}${l[5]?`，IG：${esc(l[5])}`:''}</p>${p.n?`<p><span class="tag">改名</span> ${esc(p.n[1])} → ${esc(p.n[0])}<br><span class="sub">依據：${esc(p.n[2])}</span> ${src(p.n[3])}</p>`:''}${p.s?`<p><span class="tag${p.s[0]==='離隊'?'':' o'}">${p.s[0]}</span> ${esc(p.s[1])} ${src(p.s[2])}</p>`:''}<div>${[...p.r].reverse().map(r=>`<div class="tl${pk(r)?' p3':''}"><b>${r[0]}</b>${pk(r)?`<img tabindex="0" role="button" title="放入標籤" src="${pk(r)}" alt="將 ${esc(r[3])} ${r[0]} 年照片放入標籤">`:''}<span>${esc(r[3])}${r[2]?' #'+esc(r[2]):''}</span>${chip(T[r[1]][0])}</div>`).join('')}</div>`;const pics=$('db').querySelectorAll('img[role=button]');
-if(pics.length)$('db').insertAdjacentHTML('afterbegin','<p class="sub">點年份照片，把人像放進簽名球標籤。</p>');
+if(pics.length)$('db').insertAdjacentHTML('afterbegin','<p class="sub">點照片帶入該年度的標籤資料並自動去背。</p>');
 pics.forEach(pic=>{
  pic.style.cursor='pointer';
- pic.onclick=()=>{$('dl').close();pendingPhoto=pic.src;location.hash='labels';deliverPhoto()};
+ pic.onclick=()=>{$('dl').close();useGirl([...p.r].reverse().filter(r=>pk(r))[Array.from(pics).indexOf(pic)])};
  pic.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();pic.click()}};
 });
 $('dl').showModal();$('dl').scrollTop=0}
@@ -143,16 +143,17 @@ function wideBook(on){$('v-books').classList.toggle('wide',on);$('expandBook').t
 $('expandBook').onclick=()=>wideBook(!$('v-books').classList.contains('wide'));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')wideBook(false)});
 let pendingPhoto='';
+function useGirl(r){pendingPhoto=r;location.hash='labels';deliverPhoto()}
 function deliverPhoto(){
  const frame=$('studio');
- if(pendingPhoto&&frame.contentWindow?.setLabelPhoto){
-   frame.contentWindow.setLabelPhoto(pendingPhoto);
+ if(pendingPhoto&&frame.contentWindow?.setLabelGirl){
+   frame.contentWindow.setLabelGirl(pendingPhoto,pk(pendingPhoto));
    pendingPhoto='';
  }
 }
 $('studio').addEventListener('load',deliverPhoto);
-function show(){const h=location.hash.slice(1),v=V.includes(h)?h:'roster';for(const x of V)$('v-'+x).hidden=x!==v;if(v==='labels'&&!$('studio').hasAttribute('src'))$('studio').src='/signature-label-studio/?v=1.14.0';if(v!=='books')lockBooks();$('hero').hidden=v!=='events';document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));$('nav').classList.remove('open');$('burger').setAttribute('aria-expanded',false)}
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(e.target===$('dl'))return $('dl').close();if(!b)return;const d=b.dataset;if(d.p)person(+d.p);else if('k' in d){const i=b.parentNode.id;if(i==='ce'){S.e=d.k;events()}else if(i==='cc'){S.c=d.k;changes()}else if(i==='ch'){S.h=d.k;hist()}else if(i==='cn'){S.n=d.k;news()}else{if(i==='cy')S.y=+d.k;else S.t=d.k;$('qr').value='';roster()}}else if(b.id==='dx')$('dl').close();else if(b.id==='burger')b.setAttribute('aria-expanded',$('nav').classList.toggle('open'))});
+function show(){const h=location.hash.slice(1),v=V.includes(h)?h:'roster';for(const x of V)$('v-'+x).hidden=x!==v;if(v==='labels'&&!$('studio').hasAttribute('src'))$('studio').src='/signature-label-studio/?v=1.15.0';if(v!=='books')lockBooks();$('hero').hidden=v!=='events';document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));$('nav').classList.remove('open');$('burger').setAttribute('aria-expanded',false)}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(e.target===$('dl'))return $('dl').close();if(!b)return;const d=b.dataset;if(e.target.hasAttribute('data-row'))return useGirl(D.people[+d.p].r[+e.target.dataset.row]);if(d.p)person(+d.p);else if('k' in d){const i=b.parentNode.id;if(i==='ce'){S.e=d.k;events()}else if(i==='cc'){S.c=d.k;changes()}else if(i==='ch'){S.h=d.k;hist()}else if(i==='cn'){S.n=d.k;news()}else{if(i==='cy')S.y=+d.k;else S.t=d.k;$('qr').value='';roster()}}else if(b.id==='dx')$('dl').close();else if(b.id==='burger')b.setAttribute('aria-expanded',$('nav').classList.toggle('open'))});
 $('qe').oninput=()=>D&&events();$('qr').oninput=()=>D&&roster();addEventListener('hashchange',()=>{show();scrollTo(0,0)});show();
 const missing=[];
 async function loadPhotos(y){
@@ -174,3 +175,4 @@ fetch('data.json?v='+revision,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;retu
 </script>
 </body>
 </html>
+
