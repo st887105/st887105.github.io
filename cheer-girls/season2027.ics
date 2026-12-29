@@ -501,4 +501,78 @@ LOCATION:東京巨蛋
 DESCRIPTION:11/18 到 11/20 循環賽，11/21 獎牌賽。
 URL:https://fc.bnext.com.tw/articles/view/4857
 END:VEVENT
+BEGIN:VEVENT
+UID:season27-falcons-01-06@st887105.github.io
+DTSTAMP:20261229T003136Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】東超｜台鋼獵鷹 vs 野馬
+LOCATION:高雄市鳳山體育館
+DESCRIPTION:19:10 開賽，Wing Stars 出勤名單及簽名合照待確認
+ 。預售自 2026/10/2 12:00 至開賽，餘票以售票網為準。
+URL:https://ticket-tsgghosthawks.tsgsports.tw/info/EASL
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-falcons-01-09@st887105.github.io
+DTSTAMP:20261229T003136Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜台鋼獵鷹 vs 臺北富邦勇士
+LOCATION:高雄市鳳山體育館
+DESCRIPTION:14:30 開賽，Wing Stars 出勤名單及簽名合照待確認
+ 。預售自 2026/10/15 12:00 至開賽，餘票以售票網為準。
+URL:https://ticket-tsgghosthawks.tsgsports.tw/info/Tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-falcons-01-10@st887105.github.io
+DTSTAMP:20261229T003136Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜台鋼獵鷹 vs 洋基工程方舟
+LOCATION:高雄市鳳山體育館
+DESCRIPTION:14:30 開賽，Wing Stars 出勤名單及簽名合照待確認
+ 。預售自 2026/10/15 12:00 至開賽，餘票以售票網為準。
+URL:https://ticket-tsgghosthawks.tsgsports.tw/info/Tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-falcons-01-23@st887105.github.io
+DTSTAMP:20261229T003136Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜台鋼獵鷹 vs 臺北富邦勇士
+LOCATION:高雄市鳳山體育館
+DESCRIPTION:17:00 開賽，Wing Stars 出勤名單及簽名合照待確認
+ 。預售自 2026/10/15 12:00 至開賽，餘票以售票網為準。
+URL:https://ticket-tsgghosthawks.tsgsports.tw/info/Tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-falcons-01-24@st887105.github.io
+DTSTAMP:20261229T003136Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜台鋼獵鷹 vs 洋基工程方舟
+LOCATION:高雄市鳳山體育館
+DESCRIPTION:17:00 開賽，Wing Stars 出勤名單及簽名合照待確認
+ 。預售自 2026/10/15 12:00 至開賽，餘票以售票網為準。
+URL:https://ticket-tsgghosthawks.tsgsports.tw/info/Tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-cheerland@st887105.github.io
+DTSTAMP:20261229T003136Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:【已開賣】CHEERLAND 2027 啦啦隊嘉年華
+LOCATION:臺北三創生活園區 12 樓多元展演廳
+DESCRIPTION:上半場 10:00–15:00，下半場 16:00–21:00。2026/12/18 
+ 12:00 全面開賣。座位票不含簽名及合照，須另購 NT$3\,290 
+ 女孩個人活動套組，限指定場次。餘額及個人班表請查
+ 主辦頁。
+URL:https://www.stancave.com/en/pages/cl
+END:VEVENT
 END:VCALENDAR
