@@ -8,8 +8,8 @@
 <canvas id="photo" width="1" height="1"></canvas><div id="msg" role="status"></div></section>
 <section><h2>2　核對候選筆跡</h2>
 <select id="kind"><option>全部身分</option><option>中職球員</option><option>啦啦隊</option></select>
-<div id="results"></div><small>只比對本機已確認的樣本。依筆跡輪廓相似度排序，不能鑑定真偽。</small>
-<h2>網路找樣本</h2><input type="text" id="hint" placeholder="線索，例如球隊、背號、年份或姓名">
+<div id="results"></div><small>比對本機紀錄與共用參考樣本。依筆跡輪廓相似度排序，不能鑑定真偽。</small>
+<details><summary id="total">載入共用樣本中…</summary><small>可用下方線索欄搜尋。背號依名單，簽署年份未確認，未鑑定真偽。</small><div id="shared"></div></details><h2>網路找樣本</h2><input type="text" id="hint" placeholder="線索，例如球隊、背號、年份或姓名">
 <a id="web" target="_blank" rel="noopener noreferrer">搜尋網路簽名圖片 ↗</a>　<a href="https://lens.google.com/" target="_blank" rel="noopener noreferrer">Google Lens 以圖搜尋 ↗</a>
 <small>圖片搜尋只送出文字線索。使用 Lens 需在 Google 另選照片上傳。</small></section>
 <section><h2>3　確認後自動產生紀錄圖</h2>
@@ -19,13 +19,20 @@
 <section><h2 id="count">成功紀錄</h2><button id="backup">下載紀錄與縮圖備份</button><div id="log"></div></section>熱愛中職女孩
 <script>
 const $=s=>document.getElementById(s),c=$('photo'),ctx=c.getContext('2d',{willReadFrequently:true}),db=indexedDB.open('cheer-sign-v1',1)
-let rows=[],pic,vec,start,ready=false
+let refs=[],rows=[],pic,vec,start,ready=false
 db.onupgradeneeded=()=>db.result.createObjectStore('samples',{keyPath:'id',autoIncrement:true})
 db.onerror=()=>$('status').textContent='此瀏覽器無法使用本機資料庫。'
 const table=()=>db.result.transaction('samples','readwrite').objectStore('samples')
 db.onsuccess=refresh
 function refresh(){let q=table().getAll();q.onsuccess=()=>{rows=q.result.reverse();ready=true;render()}}
 function entry(r,candidate){
+ if(r.shared){
+ const p=document.createElement('p'),btn=document.createElement('button')
+ p.textContent=r.who+' ｜ '+r.team+' #'+r.number+' · '+r.note+' ｜ '+r.source+' '+r.position+' '
+ btn.textContent='帶入核對'
+ btn.onclick=()=>{$('who').value=r.who;$('team').value=r.team+' #'+r.number;$('role').value=r.role;$('source').value='共用參考 '+r.id+'（照片標籤，未鑑定）';$('who').focus()}
+ p.append(btn);return p
+ }
  let a=document.createElement('article'),im=new Image(),b=document.createElement('button')
  let link=document.createElement('a');im.src=r.card||r.img;im.alt='下載紀錄圖';link.href=im.src;link.download='簽名球-'+r.id+'.png';link.append(im);b.textContent=candidate?'帶入核對':'刪除'
  b.onclick=()=>{if(candidate){for(let k of ['role','who','team'])$(k).value=r[k];$('source').value='比對本機紀錄 #'+r.id;$('who').focus()}else if(confirm('刪除此筆紀錄及樣本？')){table().delete(r.id).transaction.oncomplete=refresh}}
@@ -35,7 +42,9 @@ function render(){
  $('ok').disabled=!ready||!!pic&&!vec
  $('count').textContent='成功紀錄 · '+rows.length
  $('log').replaceChildren(...rows.map(r=>entry(r,false)))
- let k=$('kind'),a=rows.filter(r=>r.vec&&(!k.selectedIndex||r.role===k.value))
+ let k=$('kind'),a=rows.concat(refs).filter(r=>r.vec&&(!k.selectedIndex||r.role===k.value))
+ const terms=$('hint').value.trim().split(/\s+/)
+ $('shared').replaceChildren(...refs.filter(r=>terms.every(t=>(r.team+r.who+' #'+r.number+r.note).includes(t))).map(r=>entry(r,true)))
  $('web').href='https://www.google.com/search?tbm=isch&q='+encodeURIComponent('中職 '+(k.selectedIndex?k.value:'球員 啦啦隊')+' 簽名球 '+$('hint').value)
  let d=$('results');d.textContent=!a.length?'尚無這類樣本，可先搜尋網路或用親簽球建立第一筆。':!vec?'請拍照或選圖。':'沒有接近的筆跡，可改用網路搜尋。'
  if(vec){let hits=a.map(r=>[r,r.vec.reduce((s,v,i)=>s+v*vec[i],0)]).filter(h=>h[1]>.48).sort((a,b)=>b[1]-a[1]).slice(0,4)
@@ -61,7 +70,7 @@ function analyze(){
  let diff=(l(i-16)+l(i+16)+l(i-2560)+l(i+2560))/4-l(i)
  if(diff>26){v[Math.floor(y/10)*16+Math.floor(x/10)]++;n++}}
  let norm=Math.hypot(...v);vec=n>18?v.map(z=>z/norm):null
- $('msg').textContent=vec?'已比對本機樣本。':'筆跡不清楚，請靠近重拍。';render()
+ $('msg').textContent=vec?'已比對可用樣本。':'筆跡不清楚，請靠近重拍。';render()
 }
 function reset(){if(!pic)return;let f=Math.min(1,960/Math.max(pic.width,pic.height));c.width=pic.width*f;c.height=pic.height*f;ctx.drawImage(pic,0,0,c.width,c.height);analyze()}
 $('reset').onclick=reset
@@ -77,4 +86,8 @@ $('save').onsubmit=e=>{e.preventDefault();if(!ready||(pic&&!vec)||!$('who').valu
  let tx=table().add(r).transaction;vec=null;$('ok').disabled=true;tx.oncomplete=()=>{clearForm();$('status').textContent='已記錄 '+r.who+'，點下方圖卡下載。';pic=null;c.width=c.height=1;$('msg').textContent='';refresh()};tx.onabort=()=>{ready=true;vec=r.vec;render();$('status').textContent='儲存失敗，請檢查可用空間。'}}
 $('backup').onclick=()=>{let a=document.createElement('a');a.download='簽名球紀錄.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(rows)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
 render()
+fetch('sign-samples.json',{cache:'no-cache'}).then(r=>r.json()).then(list=>{
+ refs=list.map(r=>{let n=Math.hypot(...r.features);return {...r,shared:true,vec:r.features.map(x=>x/n)}})
+ $('total').textContent='共用參考樣本 · '+refs.length+' 筆（展開查詢）';render()
+}).catch(()=>{$('total').textContent='共用樣本載入失敗，請重新整理'})
 </script></html>
