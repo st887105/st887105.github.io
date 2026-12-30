@@ -575,4 +575,118 @@ DESCRIPTION:上半場 10:00–15:00，下半場 16:00–21:00。2026/12/18
  主辦頁。
 URL:https://www.stancave.com/en/pages/cl
 END:VEVENT
+BEGIN:VEVENT
+UID:season27-pilots-01-03@st887105.github.io
+DTSTAMP:20261230T003009Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】東超｜桃園璞園領航猿 vs 香港東方
+LOCATION:桃園市立綜合體育館
+DESCRIPTION:17:10 開賽。Pilots Crew 個別出勤及簽名合照待官方
+ 確認。
+URL:https://pleagueofficial.com/easl/140
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-pilots-01-09@st887105.github.io
+DTSTAMP:20261230T003009Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜桃園璞園領航猿 vs 洋基工程方
+ 舟
+LOCATION:桃園市立綜合體育館
+DESCRIPTION:17:00 開賽。Pilots Crew 個別出勤及簽名合照待官方
+ 確認。
+URL:https://pleagueofficial.com/game/741
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-pilots-01-10@st887105.github.io
+DTSTAMP:20261230T003009Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜桃園璞園領航猿 vs 臺北富邦勇
+ 士
+LOCATION:桃園市立綜合體育館
+DESCRIPTION:17:00 開賽。Pilots Crew 個別出勤及簽名合照待官方
+ 確認。
+URL:https://pleagueofficial.com/game/743
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-pilots-01-13@st887105.github.io
+DTSTAMP:20261230T003009Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜桃園璞園領航猿 vs 臺北富邦勇
+ 士
+LOCATION:桃園市立綜合體育館
+DESCRIPTION:19:00 開賽。Pilots Crew 個別出勤及簽名合照待官方
+ 確認。
+URL:https://pleagueofficial.com/game/722
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-pilots-02-27@st887105.github.io
+DTSTAMP:20261230T003009Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜桃園璞園領航猿 vs 洋基工程方
+ 舟
+LOCATION:桃園市立綜合體育館
+DESCRIPTION:17:00 開賽。Pilots Crew 個別出勤及簽名合照待官方
+ 確認。
+URL:https://pleagueofficial.com/game/759
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-pilots-02-28@st887105.github.io
+DTSTAMP:20261230T003009Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜桃園璞園領航猿 vs 台鋼獵鷹
+LOCATION:桃園市立綜合體育館
+DESCRIPTION:17:00 開賽。Pilots Crew 個別出勤及簽名合照待官方
+ 確認。
+URL:https://pleagueofficial.com/game/760
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-falcons-03-19@st887105.github.io
+DTSTAMP:20261230T003009Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜台鋼獵鷹 vs 洋基工程方舟
+LOCATION:高雄市鳳山體育館
+DESCRIPTION:19:00 開賽。Wing Stars 個別出勤及簽名合照待官方
+ 確認。
+URL:https://pleagueofficial.com/game/767
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-falcons-03-21@st887105.github.io
+DTSTAMP:20261230T003009Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜台鋼獵鷹 vs 桃園璞園領航猿
+LOCATION:高雄市鳳山體育館
+DESCRIPTION:14:30 開賽。Wing Stars 個別出勤及簽名合照待官方
+ 確認。
+URL:https://pleagueofficial.com/game/769
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-tendrum-01-23@st887105.github.io
+DTSTAMP:20261230T003009Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:【場地異動】李雅英 × 十鼓文創園區特別見面會
+LOCATION:臺南十鼓文創園區・夢糖劇場
+DESCRIPTION:15:45–16:45，改至室內自由入座。A1 入口 14:45 開
+ 放排隊，15:15 驗票。2026/9/28 12:00 開賣，線上早鳥 560 元
+ 至 2026/12/31，原價 600 元，含入園。主辦規劃舞台大合照
+ ，未公告個別合照或簽名。餘票依售票頁為準。
+URL:https://www.tendrum.com.tw/TpNewsInfo/zt/476
+END:VEVENT
 END:VCALENDAR

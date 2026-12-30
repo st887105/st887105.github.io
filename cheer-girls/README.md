@@ -2,6 +2,13 @@
 
 個人整理。`index.html` 是網頁，`data.json` 是資料。
 
+## 2026-12-30 更新
+
+- [十鼓文創園區](https://www.tendrum.com.tw/TpNewsInfo/zt/476)的 1/23 李雅英見面會改至夢糖劇場。活動附 [KKTIX](https://ten-drum.kktix.cc/events/5e9253ab?locale=en) 連結及場地異動紀錄。
+- [味全龍 12/29 聲明由 TSNA 引述](https://tsna.com/article/207638)，另比對[聯合報](https://udn.com/news/story/7001/9968555)。四人約滿離隊，掌沛預計轉任主持人。保留歷年名單及半身照，去留傳聞併入修正歷程。departure.season 可在新年度名單公布前顯示已公告的離隊紀錄。2027 開季名單完成 0／6 隊，仍預設 2026。
+- [聯盟賽程](https://pleagueofficial.com/schedule-all/2026-27)補齊桃園、鳳山日期和場館。[12/30](https://pleagueofficial.com/easl/139) 與 [1/3](https://pleagueofficial.com/easl/140) 開賽時間各更正 10 分鐘。原班表來源留在 revisions，賽程無法證明個別出勤。
+- 行事曆沿用 47 個 UID，新增桃園 6 場、鳳山 2 場及臺南見面會，共 56 筆。匯入檔不會自動更新。手機選單可開啟賽程，搜尋支援「臺」與「台」互查。
+
 ## 2026-12-29 更新
 
 - 公開頁曾載到前一日資料。資料請求依臺灣日期區分快取並重新驗證，行事曆下載連結帶入賽程查核日期。
