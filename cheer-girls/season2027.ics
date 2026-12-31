@@ -689,4 +689,55 @@ DESCRIPTION:15:45–16:45，改至室內自由入座。A1 入口 14:45 開
  ，未公告個別合照或簽名。餘票依售票頁為準。
 URL:https://www.tendrum.com.tw/TpNewsInfo/zt/476
 END:VEVENT
+BEGIN:VEVENT
+UID:season27-dea-01-02@st887105.github.io
+DTSTAMP:20261231T003313Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】TPBL｜我的台WAY時代・新北中信特攻
+  vs 福爾摩沙夢想家
+LOCATION:新莊體育館
+DESCRIPTION:17:00 開賽。2026/10/15 12:00 全面開賣，餘票依售票
+ 頁為準。Passion Sisters 每日班表及簽名合照待官方確認。
+URL:https://tpbl.basketball/schedule/27584
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-dea-01-03@st887105.github.io
+DTSTAMP:20261231T003313Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】TPBL｜我的台WAY時代・新北中信特攻
+  vs 新竹御嵿攻城獅
+LOCATION:新莊體育館
+DESCRIPTION:17:00 開賽。2026/10/15 12:00 全面開賣，餘票依售票
+ 頁為準。Passion Sisters 每日班表及簽名合照待官方確認。
+URL:https://tpbl.basketball/schedule/27586
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-braves-03-20@st887105.github.io
+DTSTAMP:20261231T003313Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜臺北富邦勇士 vs 桃園璞園領航
+ 猿
+LOCATION:臺北和平籃球館
+DESCRIPTION:17:00 開賽。Fubon Angels 個人班表及簽名合照待官
+ 方確認。
+URL:https://pleagueofficial.com/game/768
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-braves-03-21@st887105.github.io
+DTSTAMP:20261231T003313Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜臺北富邦勇士 vs 洋基工程方舟
+LOCATION:臺北和平籃球館
+DESCRIPTION:17:00 開賽。Fubon Angels 個人班表及簽名合照待官
+ 方確認。
+URL:https://pleagueofficial.com/game/770
+END:VEVENT
 END:VCALENDAR

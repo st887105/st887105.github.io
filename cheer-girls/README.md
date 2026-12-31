@@ -2,6 +2,12 @@
 
 個人整理。`index.html` 是網頁，`data.json` 是資料。
 
+## 2026-12-31 更新
+
+- [高雄](https://takao.kcg.gov.tw/article/3962)晚會 18:55 開始，[臺北](https://2027newyear.travel.taipei/zh-tw/)與宜蘭 19:00 開始。programStart 記晚會時間，startTime 只在確認登臺時間後填入。[新竹縣政府節目表](https://www.youtube.com/watch?v=0ha4RoP9cfY)列南珉貞 22:20。
+- [特攻主題週](https://ctbcdea.com.tw/news/513)核對 [1/2](https://tpbl.basketball/schedule/27584)、[1/3](https://tpbl.basketball/schedule/27586) 賽程與售票。合併名單保留在 revisions，兩日個人班表待核對。新增勇士 [3/20](https://pleagueofficial.com/game/768)、[3/21](https://pleagueofficial.com/game/770) 主場賽程。行事曆沿用 56 個 UID，新增 4 場，共 60 筆。
+- 六隊 2027 開季名單完成 0／6 隊。預設 2026，未沿用舊照。中職主題日未查到可新增的公告，籃球主題週僅列於活動與賽程。
+
 ## 2026-12-30 更新
 
 - [十鼓文創園區](https://www.tendrum.com.tw/TpNewsInfo/zt/476)的 1/23 李雅英見面會改至夢糖劇場。活動附 [KKTIX](https://ten-drum.kktix.cc/events/5e9253ab?locale=en) 連結及場地異動紀錄。
