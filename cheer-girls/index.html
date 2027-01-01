@@ -41,11 +41,22 @@ dialog{border:0;padding:0;background:var(--bg);color:var(--ink);border-radius:18
 </style>
 </head>
 <body>
-<header><div class="w"><h1>中職啦啦隊照片版</h1><nav id="nav" aria-label="主選單"><a href="#events">活動</a><a href="#season">2027 賽程</a><a href="#roster">各隊名單</a><a href="sign.html">簽名球核對</a><a href="#labels">標籤</a><a href="#changes">成員異動</a><a href="#history">隊史</a><a href="#news">消息</a></nav><button id="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="nav"><svg width="22" height="18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 2h18M2 9h18M2 16h18"/></svg></button></div></header>
+<header><div class="w"><h1>中職啦啦隊照片版</h1><nav id="nav" aria-label="主選單"><a href="#events">活動</a><a href="#season">2027 賽程</a><a href="#stadiums">球場視角</a><a href="#roster">各隊名單</a><a href="sign.html">簽名球核對</a><a href="#labels">標籤</a><a href="#changes">成員異動</a><a href="#history">隊史</a><a href="#news">消息</a></nav><button id="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="nav"><svg width="22" height="18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 2h18M2 9h18M2 16h18"/></svg></button></div></header>
 <section id="hero"><div class="w" id="hb"></div></section>
 <main class="w">
 <section id="v-events"><h2>活動</h2><p class="sub" id="ue"></p><div class="bar"><input type="search" id="qe" placeholder="搜尋女孩、活動、地點" aria-label="搜尋活動"><div class="chips" id="ce"></div></div><div id="le"><p class="empty">資料載入中</p></div></section>
-<section id="v-season" hidden><h2>2027 賽程、活動與主題日</h2><p class="sub" id="us"></p><a class="phl" id="seasonDownload" href="season2027.ics" download>下載 2027 行事曆（ICS）</a><p class="sub">春訓依連續開放日分組，行事曆逐日列出。以全天標示賽期與活動日期，匯入後不會自動更新。各場時間以主辦單位公告為準。</p><div id="ls"></div></section>
+<section id="v-stadiums" hidden>
+<h2>球場視角</h2>
+<article style="background:white;border-radius:16px;padding:clamp(16px,4vw,32px);border-top:5px solid #e87524">
+<h3 style="margin-top:0">臺南亞太棒球場</h3>
+<p>想看清楚啦啦隊的應援動作？在座位圖上點選座位，或輸入區、排、號，就能預覽看臺視野，看看護網和欄杆會不會擋住視線。</p>
+<p>也可以比較日曬、遮雨情況，或用手機拍照模擬功能確認取景範圍。</p>
+<a class="phl" href="https://baseballviews.com/tainan/" target="_blank" rel="noopener noreferrer">開啟 3D 座位視角 ↗</a>
+<p class="sub">另開分頁前往「球場視角」Baseball Views。模擬畫面僅供參考，實際視野以現場為準。</p>
+</article>
+<p><a class="readlink" href="#season">查看 2027 賽程與主題日</a></p>
+</section>
+<section id="v-season" hidden><h2>2027 賽程、活動與主題日</h2><p class="sub" id="us"></p><a class="phl" id="seasonDownload" href="season2027.ics" download>下載 2027 行事曆（ICS）</a><p class="sub">春訓依連續開放日分組，行事曆逐日列出。以全天標示賽期與活動日期，匯入後不會自動更新。各場時間以主辦單位公告為準。</p><p><a class="readlink" href="#stadiums">選位前先看臺南亞太棒球場 3D 視角 →</a></p><div id="ls"></div></section>
 <section hidden class="locked" id="v-books"><h2>應援女孩全圖鑑</h2>
 <form id="bookGate" class="shelf"><label for="emailBook"><strong>請輸入 Google 帳戶的電子信箱</strong></label><input id="emailBook" type="email" required pattern=".+@.+[.].+" autocomplete="email" placeholder="name@example.com"><p class="sub">信箱會傳給 Google 協助選擇帳戶，本站不儲存。首次閱讀請在下一步申請權限。</p><button class="phl" type="submit">繼續閱讀</button></form>
 <div class="bookYears" aria-label="選擇圖鑑年份"><button data-volume="1LsrD7bFzYuGB_0y29moddhYTepN_kwCs" aria-pressed="false">2026</button><button data-volume="1J-ZeDXqy6PNSxY2PmWCJBK4BlJN4SZIg" aria-pressed="false">2025</button><button data-volume="1p3FENAvzTu33PWXROgVLbgXVKTtF24Zk" aria-pressed="false">2024</button><button data-volume="1LWwUVOYvUS--8AV7ZavEHogqkm_Jpxch" aria-pressed="false">2023</button><button data-volume="14trgHy_Cgitwdc74WvQrnV0nixMfTgcD" aria-pressed="false">2022</button></div>
@@ -68,7 +79,7 @@ dialog{border:0;padding:0;background:var(--bg);color:var(--ink);border-radius:18
 const T={RG:['樂天女孩','#8b1236','#fff'],PS:['Passion Sisters','#ffd21f','#2b0a1b'],UG:['Uni-Girls','#f58220','#2b0a1b'],FA:['Fubon Angels','#0b5cad','#fff'],DB:['Dragon Beauties','#d92231','#fff'],WS:['Wing Stars','#0b6040','#fff']},NM=Object.fromEntries(Object.values(T).map(v=>[v[0],v]));NM['Rhino Angels']=['Rhino Angels','#5b3a8c','#fff'];NM['Pilots Crew']=['Pilots Crew','#4b2a86','#fff'];
 const st=v=>`--c:${v[1]};--k:${v[2]}`,chip=n=>{const v=NM[n]||[n,'#73495d','#fff'];return`<span class="team" style="${st(v)}">${esc(n)}</span>`},un=v=>v?` <span class="tag">${esc(v)}</span>`:'';
 const link=(u,l)=>/^https:\/\//.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l||'來源')}</a>`:esc(l||'');
-const V=['labels','books','events','season','roster','changes','history','news'],S={y:2026,t:'',e:'up',n:'',h:'',c:'mv'};let D,YS=[];const last=p=>p.r[p.r.length-1],bd=b=>b?+b.slice(0,2)+'/'+ +b.slice(2):'未知',WD='日一二三四五六';
+const V=['labels','books','events','season','stadiums','roster','changes','history','news'],S={y:2026,t:'',e:'up',n:'',h:'',c:'mv'};let D,YS=[];const last=p=>p.r[p.r.length-1],bd=b=>b?+b.slice(0,2)+'/'+ +b.slice(2):'未知',WD='日一二三四五六';
 const today=()=>{const d=new Date();return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const cs=(id,a,cur)=>{const x=$(id).scrollLeft;$(id).innerHTML=a.map(([k,l])=>`<button class="chip" data-k="${esc(k)}" aria-pressed="${String(k)===String(cur)}">${esc(l)}</button>`).join('');$(id).scrollLeft=x};
 const src=k=>!k?'':k.startsWith('b:')?`（${k.slice(2,6)} 年圖鑑隊伍介紹）`:link(D.src[k][1],D.src[k][0]);
