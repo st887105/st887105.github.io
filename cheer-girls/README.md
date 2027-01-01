@@ -2,6 +2,12 @@
 
 個人整理。`index.html` 是網頁，`data.json` 是資料。
 
+## 2027-01-01 更新
+
+- [統一獅春訓 ibon](https://ticket.ibon.com.tw/ActivityInfo/Details/40168)補齊臺南 17 場平日及 7 場假日票價。平日一、三壘指定席於本後席次完售後才開賣。假日活動另行公告。
+- 1/23 [臺南十鼓李雅英見面會](https://www.tendrum.com.tw/TpNewsInfo/zt/476)早鳥已截止。[KKTIX](https://ten-drum.kktix.cc/events/5e9253ab?locale=en)列全票 600 元、身障票及輪椅票 300 元。含入園，定目劇另購。舞台大合照與個人合照分開查核。
+- 行事曆保留 60 個 UID，更新 25 筆說明。已下載者請重新匯入並留意重複事件。六隊 2027 開季名單完整核對 0／6，仍預設 2026。未新增主題日、成員或照片。
+
 ## 2026-12-31 更新
 
 - [高雄](https://takao.kcg.gov.tw/article/3962)晚會 18:55 開始，[臺北](https://2027newyear.travel.taipei/zh-tw/)與宜蘭 19:00 開始。programStart 記晚會時間，startTime 只在確認登臺時間後填入。[新竹縣政府節目表](https://www.youtube.com/watch?v=0ha4RoP9cfY)列南珉貞 22:20。

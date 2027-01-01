@@ -4,290 +4,362 @@ PRODID:-//Cheer Girls//2027//TW
 X-WR-CALNAME:2027 中職與國際賽
 BEGIN:VEVENT
 UID:season27-01-16@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:假日 07:30 開放，專屬活動另行公告。實名制購
- 票，開放至團體練習結束。
+DESCRIPTION:假日 07:30 開放。一、三壘指定席 200 元，本後指
+ 定席 300 元、貴賓席 500 元。球探席單人 350 元、雙人 700 
+ 元，家庭席 5 人 1,500 元。專屬活動另行公告。實名制購
+ 票，開放至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-01-17@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:假日 07:30 開放，專屬活動另行公告。實名制購
- 票，開放至團體練習結束。
+DESCRIPTION:假日 07:30 開放。一、三壘指定席 200 元，本後指
+ 定席 300 元、貴賓席 500 元。球探席單人 350 元、雙人 700 
+ 元，家庭席 5 人 1,500 元。專屬活動另行公告。實名制購
+ 票，開放至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-01-18@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-01-19@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-01-21@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-01-22@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-01-23@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:假日 07:30 開放，專屬活動另行公告。實名制購
- 票，開放至團體練習結束。
+DESCRIPTION:假日 07:30 開放。一、三壘指定席 200 元，本後指
+ 定席 300 元、貴賓席 500 元。球探席單人 350 元、雙人 700 
+ 元，家庭席 5 人 1,500 元。專屬活動另行公告。實名制購
+ 票，開放至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-01-24@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:假日 07:30 開放，專屬活動另行公告。實名制購
- 票，開放至團體練習結束。
+DESCRIPTION:假日 07:30 開放。一、三壘指定席 200 元，本後指
+ 定席 300 元、貴賓席 500 元。球探席單人 350 元、雙人 700 
+ 元，家庭席 5 人 1,500 元。專屬活動另行公告。實名制購
+ 票，開放至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-01-26@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-01-27@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-01-28@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-01-29@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-01-31@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:假日 07:30 開放，專屬活動另行公告。實名制購
- 票，開放至團體練習結束。
+DESCRIPTION:假日 07:30 開放。一、三壘指定席 200 元，本後指
+ 定席 300 元、貴賓席 500 元。球探席單人 350 元、雙人 700 
+ 元，家庭席 5 人 1,500 元。專屬活動另行公告。實名制購
+ 票，開放至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-02-01@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-02-02@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-02-03@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-02-11@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-02-12@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-02-13@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:假日 07:30 開放，專屬活動另行公告。實名制購
- 票，開放至團體練習結束。
+DESCRIPTION:假日 07:30 開放。一、三壘指定席 200 元，本後指
+ 定席 300 元、貴賓席 500 元。球探席單人 350 元、雙人 700 
+ 元，家庭席 5 人 1,500 元。專屬活動另行公告。實名制購
+ 票，開放至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-02-14@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:假日 07:30 開放，專屬活動另行公告。實名制購
- 票，開放至團體練習結束。
+DESCRIPTION:假日 07:30 開放。一、三壘指定席 200 元，本後指
+ 定席 300 元、貴賓席 500 元。球探席單人 350 元、雙人 700 
+ 元，家庭席 5 人 1,500 元。專屬活動另行公告。實名制購
+ 票，開放至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-02-16@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-02-17@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-02-18@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-02-19@st887105.github.io
-DTSTAMP:20261228T003122Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 TRANSP:TRANSPARENT
 SUMMARY:【已開賣】統一獅春訓 ONE DAY PASS
 LOCATION:臺南市立棒球場
-DESCRIPTION:平日 09:00 開放。實名制購票，開放至團體練習
- 結束。
+DESCRIPTION:平日 09:00 開放。本後指定席 200 元，球探席單人
+  250 元、雙人 500 元，家庭席 5 人 1,000 元。本後席次售完
+ 才開賣一、三壘指定席，每席 150 元。實名制購票，開放
+ 至團體練習結束。餘票依 ibon 為準。
 URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40168
 END:VEVENT
 BEGIN:VEVENT
@@ -677,16 +749,18 @@ URL:https://pleagueofficial.com/game/769
 END:VEVENT
 BEGIN:VEVENT
 UID:season27-tendrum-01-23@st887105.github.io
-DTSTAMP:20261230T003009Z
+DTSTAMP:20270101T003100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 TRANSP:TRANSPARENT
-SUMMARY:【場地異動】李雅英 × 十鼓文創園區特別見面會
+SUMMARY:【早鳥已截止】李雅英 × 十鼓文創園區特別見面會
 LOCATION:臺南十鼓文創園區・夢糖劇場
-DESCRIPTION:15:45–16:45，改至室內自由入座。A1 入口 14:45 開
- 放排隊，15:15 驗票。2026/9/28 12:00 開賣，線上早鳥 560 元
- 至 2026/12/31，原價 600 元，含入園。主辦規劃舞台大合照
- ，未公告個別合照或簽名。餘票依售票頁為準。
+DESCRIPTION:15:45–16:45，場地已改至室內夢糖劇場，自由入
+ 座。A1 入口 14:45 開放排隊，15:15 驗票。早鳥已於 2026/12/3
+ 1 截止。全票 600 元，身障票及輪椅票 300 元，輪椅席請
+ 洽主辦。含入園，不含園區定目劇。主辦規劃舞台大合
+ 照，個別合照及簽名未公告。餘票依售票頁為準。
 URL:https://www.tendrum.com.tw/TpNewsInfo/zt/476
 END:VEVENT
 BEGIN:VEVENT
