@@ -24,7 +24,7 @@ fieldset{border:0;padding:0;margin:0 0 14px;display:flex;gap:8px}legend{font-wei
 nav{border-bottom:1px solid var(--line)}nav .in{display:flex;gap:24px;overflow-x:auto}nav a{flex:none;padding:12px 0;color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}
 .charts{display:grid;grid-template-columns:1fr 1fr;gap:20px 48px;margin:20px 0}
 .row{display:grid;grid-template-columns:5.6em 1fr;align-items:center;gap:10px;margin:6px 0}.row i{display:block;font-style:normal;background:var(--blue);color:#fff;padding:3px 10px;border-radius:0 4px 4px 0;white-space:nowrap}.row i.free{background:#ffd23f;color:#14110f}
-table{width:100%;border-collapse:collapse;margin:16px 0}th,td{text-align:start;vertical-align:top;padding:11px 12px 11px 0;border-bottom:1px solid var(--line)}thead th{border-bottom:2px solid var(--ink)}tbody th{font-weight:500}.num td{font-variant-numeric:tabular-nums}mark{background:#ffd23f;color:#14110f;padding:1px 6px;border-radius:3px}
+table{width:100%;border-collapse:collapse;margin:16px 0}th,td{text-align:start;vertical-align:top;padding:11px 12px 11px 0;border-bottom:1px solid var(--line)}thead th{border-bottom:2px solid var(--ink)}tbody th{font-weight:500}.num td{font-variant-numeric:tabular-nums}details{border-top:1px solid var(--line);padding-block:6px}details:last-of-type{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:700;font-size:19px;padding:10px 0}mark{background:#ffd23f;color:#14110f;padding:1px 6px;border-radius:3px}
 .calc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;background:var(--soft);border-radius:10px;padding:24px;margin:20px 0 28px}.calc label{display:block;font-weight:500;margin-bottom:12px}.calc input,.calc select{display:block;width:100%;min-height:46px;font-family:inherit;font-size:17px;padding:6px 12px;border:1.5px solid #8b8ea8;border-radius:8px;background:var(--bg);color:var(--ink)}.big{font-size:clamp(28px,4vw,42px);font-weight:700;line-height:1.2;margin:0 0 4px}.big small{display:block;font-size:16px;font-weight:500}.sub{grid-column:2;margin-top:-10px;font-size:14px;color:var(--mute)}.w{grid-template-columns:8.5em 1fr}.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 48px}
 ul,ol{padding-inline-start:1.4em;margin:0}li{margin-bottom:8px;overflow-wrap:anywhere}li:target{background:var(--soft)}
 footer{background:var(--blue);color:#fff;padding-block:28px}footer p{margin:0 0 6px}
@@ -32,7 +32,7 @@ footer{background:var(--blue);color:#fff;padding-block:28px}footer p{margin:0 0 
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.stack th,.stack td{display:block;border:0;padding:2px 0}.stack tbody th{font-weight:700}.stack td{padding-inline-start:9em}.stack td::before{content:attr(data-l);float:inline-start;margin-inline-start:-9em;color:var(--mute)}}
 @media(max-width:600px){.num{font-size:13px}.num th,.num td{padding-inline-end:6px}}</style></head><body>
 <header><div class="in">
-<div class="top"><b>教師待遇與退撫</b><span>資料更新時間：<time datetime="2027-01-02T14:33+08:00">116 年 1 月 2 日 14:33</time></span></div>
+<div class="top"><b>教師待遇與退撫</b><span>資料更新時間：<time datetime="2027-01-02T14:35+08:00">116 年 1 月 2 日 14:35</time></span></div>
 <div class="hero"><div>
 <h1>116 年教師領<span class="nb">全額月退</span>，<span class="nb">55 歲</span>要 <span class="nb">30 年年資</span></h1>
 <p>58、59 歲要滿 25 年，60 歲起滿 15 年。今年起，50 到 54 歲的教師不能再靠指標數領全額月退。</p>
@@ -69,7 +69,7 @@ footer{background:var(--blue);color:#fff;padding-block:28px}footer p{margin:0 0 
 <p>月退休金只用「薪額」計算，學術研究加給、導師費和主管加給都不算進去，這是收入減少的主因。標題以碩士、薪額 650 已滿 10 年、領全額月退計算；改成自己的條件，結果會跟著變。</p>
 <div class="calc"><form id="g" onsubmit="return false"><label>目前薪額（薪點）<select id="pt"></select></label>
 <div class="two"><label>在這個薪額幾年<input id="stay" type="number" inputmode="numeric" min="1" max="40" value="10"></label><label>每月其他加給<input id="extra" type="number" inputmode="numeric" min="0" step="100" value="0"></label><label>退休時滿幾歲<input id="ga" type="number" inputmode="numeric" min="40" max="65" value="58"></label><label>退休時滿幾年年資<input id="gy" type="number" inputmode="numeric" min="15" max="40" value="30"></label></div>
-<label>學歷<select id="deg"><option value="m">碩士、博士</option><option value="b">學士</option></select></label><p class="fine" style="margin:0">其他加給填導師費、主管加給等。</p></form>
+<label>學歷<select id="deg"><option value="m">碩士、博士</option><option value="b">學士</option></select></label><p class="fine" style="margin:0">其他加給填導師費（4,000 元）、主管加給等。</p></form>
 <div id="gout" aria-live="polite"></div></div>
 <h3>同一薪額，不同年齡和年資</h3><p class="fine">用上面選的薪額和加給計算，百分比是占在職每月薪水的比率。年資較短時，在目前薪額的年數也跟著減少。</p><div id="cs"></div>
 <h3 style="margin-top:26px">怎麼算的</h3><ul>
@@ -94,10 +94,94 @@ footer{background:var(--blue);color:#fff;padding-block:28px}footer p{margin:0 0 
 <div><h3>不受停發限制的職務</h3><p>受聘執行緊急或危難的救災、救難職務，以及在山地、離島或偏遠地區公立醫療機關擔任基層醫療照護職務（條例第 78 條）。<sup><a href="#s1">1</a></sup></p></div>
 <div><h3>身心障礙且無工作能力的遺族</h3><p>領遺屬年金時，平均每月所得不得超過教職員亡故當年的法定基本工資；116 年亡故者以 30,900 元計。另須符合重度以上身心障礙等條件（施行細則第 53 條）。<sup><a href="#s5">5</a> <a href="#s6">6</a></sup></p></div></div></div></section>
 
-<section id="scale"><div class="in"><h2>教師薪資等級表</h2>
-<p>薪額自 114 年 1 月 1 日起適用，學術研究加給自 115 年 7 月 1 日起適用，已含增加的 2,000 元。調薪 4% 尚未定案，沒有計入。單位為新臺幣元，不含導師費和主管加給。<sup><a href="#s16">16</a></sup></p>
+<section id="scale"><div class="in"><h2>軍公教薪資等級表</h2>
+<p>以下都是現行標準，單位為新臺幣元，未扣稅、保費和退撫自繳額。調薪 4% 尚未定案，沒有計入。教師薪點和公務人員俸點不能直接比較，例如教師 625 和公務人員 710 都是 54,160 元。</p>
+<details open><summary>國中小教師</summary><p>薪額自 114 年 1 月 1 日起適用，學術研究加給自 115 年 7 月 1 日起適用，已含增加的 2,000 元。合計不含導師費和主管加給；導師費為每月 4,000 元，自 114 年 9 月 1 日起適用。<sup><a href="#s19">19</a></sup><sup><a href="#s16">16</a></sup></p>
 <table class="num"><thead><tr><th>薪點</th><th>本薪或年功薪</th><th>碩士以上加給</th><th>碩士以上合計</th><th>學士加給</th><th>學士合計</th></tr></thead><tbody id="sb"></tbody></table>
-<p class="fine">學術研究加給依本薪分級。學士本薪最高 450，475 以上屬年功薪，所以加給停在 32,140 元。<sup><a href="#s17">17</a></sup>年功薪最高為學士 625、碩士 650、博士 680。<sup><a href="#s18">18</a></sup>公務人員和軍人的等級表整理中。</p></div></section>
+<p class="fine">學術研究加給依本薪分級。學士本薪最高 450，475 以上屬年功薪，所以加給停在 32,140 元。<sup><a href="#s17">17</a></sup>年功薪最高為學士 625、碩士 650、博士 680。<sup><a href="#s18">18</a></sup>國中小校長、主任和組長的主管加給尚未查證。</p></details>
+<details><summary>公務人員</summary><p>每月薪水為俸額加專業加給，主管另加主管職務加給。專業加給依機關和職務適用不同表，這裡列一般行政人員的表（二）。表（二）預定併入表（三），同樣要等總預算公布，尚未生效。<sup><a href="#s7">7</a> <a href="#s16">16</a></sup></p>
+<h3>加給（115 年 7 月 1 日起，已含增加的 2,000 元）</h3><table class="num"><thead><tr><th>職等</th><th>專業加給表（二）</th><th>主管職務加給</th></tr></thead><tbody>
+<tr><th>簡任14</th><td data-l="專業加給表（二）">49,640</td><td data-l="主管職務加給">43,630</td></tr>
+<tr><th>簡任13</th><td data-l="專業加給表（二）">46,660</td><td data-l="主管職務加給">35,730</td></tr>
+<tr><th>簡任12</th><td data-l="專業加給表（二）">45,360</td><td data-l="主管職務加給">32,410</td></tr>
+<tr><th>簡任11</th><td data-l="專業加給表（二）">41,190</td><td data-l="主管職務加給">21,710</td></tr>
+<tr><th>簡任10</th><td data-l="專業加給表（二）">38,660</td><td data-l="主管職務加給">15,510</td></tr>
+<tr><th>薦任9</th><td data-l="專業加給表（二）">32,930</td><td data-l="主管職務加給">12,010</td></tr>
+<tr><th>薦任8</th><td data-l="專業加給表（二）">31,850</td><td data-l="主管職務加給">9,750</td></tr>
+<tr><th>薦任7</th><td data-l="專業加給表（二）">28,830</td><td data-l="主管職務加給">7,930</td></tr>
+<tr><th>薦任6</th><td data-l="專業加給表（二）">27,890</td><td data-l="主管職務加給">6,870</td></tr>
+<tr><th>委任5</th><td data-l="專業加給表（二）">24,730</td><td data-l="主管職務加給">6,320</td></tr>
+<tr><th>委任4</th><td data-l="專業加給表（二）">24,110</td><td data-l="主管職務加給">－</td></tr>
+<tr><th>委任3</th><td data-l="專業加給表（二）">23,750</td><td data-l="主管職務加給">－</td></tr>
+<tr><th>委任2</th><td data-l="專業加給表（二）">23,690</td><td data-l="主管職務加給">－</td></tr>
+<tr><th>委任1</th><td data-l="專業加給表（二）">23,500</td><td data-l="主管職務加給">－</td></tr></tbody></table>
+<h3>俸額（114 年 1 月 1 日起）</h3><p class="fine">「本」為本俸，「年」為年功俸；簡、薦、委為簡任、薦任、委任。各職等俸點起訖取自民間整理頁，級數與俸給法第 4 條相符。<sup><a href="#s20">20</a></sup></p><table class="num"><thead><tr><th>俸點</th><th>月支俸額</th><th>適用職等</th></tr></thead><tbody>
+<tr><th>800</th><td data-l="月支俸額">63,570</td><td data-l="適用職等">簡十二年、簡十三年、簡十四本</td></tr>
+<tr><th>790</th><td data-l="月支俸額">60,290</td><td data-l="適用職等">簡十一年、簡十二年、簡十三年</td></tr>
+<tr><th>780</th><td data-l="月支俸額">59,520</td><td data-l="適用職等">簡十年、簡十一年、簡十二年、簡十三年</td></tr>
+<tr><th>750</th><td data-l="月支俸額">57,220</td><td data-l="適用職等">簡十年、簡十一年、簡十二年、簡十三本</td></tr>
+<tr><th>730</th><td data-l="月支俸額">55,690</td><td data-l="適用職等">簡十年、簡十一年、簡十二本、簡十三本</td></tr>
+<tr><th>710</th><td data-l="月支俸額">54,160</td><td data-l="適用職等">薦九年、簡十年、簡十一年、簡十二本、簡十三本</td></tr>
+<tr><th>690</th><td data-l="月支俸額">52,630</td><td data-l="適用職等">薦九年、簡十年、簡十一本、簡十二本</td></tr>
+<tr><th>670</th><td data-l="月支俸額">51,100</td><td data-l="適用職等">薦九年、簡十本、簡十一本、簡十二本</td></tr>
+<tr><th>650</th><td data-l="月支俸額">49,560</td><td data-l="適用職等">薦九年、簡十本、簡十一本、簡十二本</td></tr>
+<tr><th>630</th><td data-l="月支俸額">48,030</td><td data-l="適用職等">薦八年、薦九年、簡十本、簡十一本</td></tr>
+<tr><th>610</th><td data-l="月支俸額">46,500</td><td data-l="適用職等">薦八年、薦九年、簡十本、簡十一本</td></tr>
+<tr><th>590</th><td data-l="月支俸額">44,970</td><td data-l="適用職等">薦七年、薦八年、薦九年、簡十本</td></tr>
+<tr><th>550</th><td data-l="月支俸額">41,900</td><td data-l="適用職等">薦七年、薦八年、薦九本</td></tr>
+<tr><th>535</th><td data-l="月支俸額">40,760</td><td data-l="適用職等">薦六年、薦七年、薦八年、薦九本</td></tr>
+<tr><th>520</th><td data-l="月支俸額">39,610</td><td data-l="適用職等">委五年、薦六年、薦七年、薦八年、薦九本</td></tr>
+<tr><th>505</th><td data-l="月支俸額">38,460</td><td data-l="適用職等">委五年、薦六年、薦七年、薦八本、薦九本</td></tr>
+<tr><th>490</th><td data-l="月支俸額">37,310</td><td data-l="適用職等">委五年、薦六年、薦七年、薦八本、薦九本</td></tr>
+<tr><th>475</th><td data-l="月支俸額">36,160</td><td data-l="適用職等">委五年、薦六年、薦七本、薦八本</td></tr>
+<tr><th>460</th><td data-l="月支俸額">35,010</td><td data-l="適用職等">委五年、薦六年、薦七本、薦八本</td></tr>
+<tr><th>445</th><td data-l="月支俸額">33,860</td><td data-l="適用職等">委四年、委五年、薦六本、薦七本、薦八本</td></tr>
+<tr><th>430</th><td data-l="月支俸額">32,710</td><td data-l="適用職等">委四年、委五年、薦六本、薦七本</td></tr>
+<tr><th>415</th><td data-l="月支俸額">31,560</td><td data-l="適用職等">委三年、委四年、委五年、薦六本、薦七本</td></tr>
+<tr><th>400</th><td data-l="月支俸額">30,410</td><td data-l="適用職等">委三年、委四年、委五年、薦六本</td></tr>
+<tr><th>385</th><td data-l="月支俸額">29,270</td><td data-l="適用職等">委三年、委四年、委五年、薦六本</td></tr>
+<tr><th>370</th><td data-l="月支俸額">28,120</td><td data-l="適用職等">委三年、委四年、委五本</td></tr>
+<tr><th>360</th><td data-l="月支俸額">27,350</td><td data-l="適用職等">委三年、委四年、委五本</td></tr>
+<tr><th>350</th><td data-l="月支俸額">26,580</td><td data-l="適用職等">委三年、委四年、委五本</td></tr>
+<tr><th>340</th><td data-l="月支俸額">25,820</td><td data-l="適用職等">委三年、委四本、委五本</td></tr>
+<tr><th>330</th><td data-l="月支俸額">25,050</td><td data-l="適用職等">委二年、委三年、委四本、委五本</td></tr>
+<tr><th>320</th><td data-l="月支俸額">24,290</td><td data-l="適用職等">委二年、委三本、委四本</td></tr>
+<tr><th>310</th><td data-l="月支俸額">23,520</td><td data-l="適用職等">委二年、委三本、委四本</td></tr>
+<tr><th>300</th><td data-l="月支俸額">22,750</td><td data-l="適用職等">委二年、委三本、委四本</td></tr>
+<tr><th>290</th><td data-l="月支俸額">21,990</td><td data-l="適用職等">委二年、委三本</td></tr>
+<tr><th>280</th><td data-l="月支俸額">21,220</td><td data-l="適用職等">委一年、委二年、委三本</td></tr>
+<tr><th>270</th><td data-l="月支俸額">20,460</td><td data-l="適用職等">委一年、委二本</td></tr>
+<tr><th>260</th><td data-l="月支俸額">19,690</td><td data-l="適用職等">委一年、委二本</td></tr>
+<tr><th>250</th><td data-l="月支俸額">18,920</td><td data-l="適用職等">委一年、委二本</td></tr>
+<tr><th>240</th><td data-l="月支俸額">18,160</td><td data-l="適用職等">委一年、委二本</td></tr>
+<tr><th>230</th><td data-l="月支俸額">17,390</td><td data-l="適用職等">委一年、委二本</td></tr>
+<tr><th>220</th><td data-l="月支俸額">16,630</td><td data-l="適用職等">委一本</td></tr>
+<tr><th>210</th><td data-l="月支俸額">16,090</td><td data-l="適用職等">委一本</td></tr>
+<tr><th>200</th><td data-l="月支俸額">15,540</td><td data-l="適用職等">委一本</td></tr>
+<tr><th>190</th><td data-l="月支俸額">15,000</td><td data-l="適用職等">委一本</td></tr>
+<tr><th>180</th><td data-l="月支俸額">14,460</td><td data-l="適用職等">委一本</td></tr>
+<tr><th>170</th><td data-l="月支俸額">13,920</td><td data-l="適用職等">委一本</td></tr>
+<tr><th>160</th><td data-l="月支俸額">13,380</td><td data-l="適用職等">委一本</td></tr></tbody></table></details>
+<details><summary>志願役軍人</summary><p>俸額自 114 年 1 月 1 日起適用，含副食費 450 元，由左到右為第 1 級起。115 年 7 月 1 日的專業加給，是 114 年表加 2,000 元的推算值，新表尚未查證。<sup><a href="#s21">21</a></sup></p><p>少校以下另有志願役勤務加給每月 15,000 元，自 114 年 4 月 1 日起適用。<sup><a href="#s22">22</a></sup></p><table class="stack"><thead><tr><th>官階</th><th>各級月支俸額</th><th>114 年專業加給</th><th>115 年 7 月推算</th></tr></thead><tbody>
+<tr><th>一級上將</th><td data-l="各級月支俸額">109,520</td><td data-l="114 年專業加給">尚未查證</td><td data-l="115 年 7 月推算">尚未查證</td></tr>
+<tr><th>二級上將</th><td data-l="各級月支俸額">109,520</td><td data-l="114 年專業加給">尚未查證</td><td data-l="115 年 7 月推算">尚未查證</td></tr>
+<tr><th>中將</th><td data-l="各級月支俸額">53,390、54,930、56,460、57,990、59,520、63,570</td><td data-l="114 年專業加給">46,640</td><td data-l="115 年 7 月推算">48,640</td></tr>
+<tr><th>少將</th><td data-l="各級月支俸額">46,500、48,030、49,560、51,100、52,630、54,160、55,690、57,220、58,760、60,290</td><td data-l="114 年專業加給">39,800</td><td data-l="115 年 7 月推算">41,800</td></tr>
+<tr><th>上校</th><td data-l="各級月支俸額">41,900、43,440、44,970、46,500、48,030、49,560、51,100、52,630、54,160、55,690、57,220、58,760</td><td data-l="114 年專業加給">34,400</td><td data-l="115 年 7 月推算">36,400</td></tr>
+<tr><th>中校</th><td data-l="各級月支俸額">37,310、38,460、39,610、40,760、41,900、43,050、44,200、45,350、46,500、47,650、48,800、49,950</td><td data-l="114 年專業加給">28,980</td><td data-l="115 年 7 月推算">30,980</td></tr>
+<tr><th>少校</th><td data-l="各級月支俸額">32,710、33,860、35,010、36,160、37,310、38,460、39,610、40,760、41,900、43,050、44,200、45,350</td><td data-l="114 年專業加給">24,940</td><td data-l="115 年 7 月推算">26,940</td></tr>
+<tr><th>上尉</th><td data-l="各級月支俸額">28,880、30,030、31,180、32,330、33,480、34,630、35,780、36,930、38,070、39,220、40,370、41,520</td><td data-l="114 年專業加給">23,880</td><td data-l="115 年 7 月推算">25,880</td></tr>
+<tr><th>中尉</th><td data-l="各級月支俸額">25,050、25,820、26,580、27,350、28,120、28,880、29,650、30,410、31,180、31,950</td><td data-l="114 年專業加給">21,720</td><td data-l="115 年 7 月推算">23,720</td></tr>
+<tr><th>少尉</th><td data-l="各級月支俸額">22,750、23,520、24,290、25,050、25,820、26,580、27,350、28,120、28,880、29,650</td><td data-l="114 年專業加給">20,750</td><td data-l="115 年 7 月推算">22,750</td></tr>
+<tr><th>一等士官長</th><td data-l="各級月支俸額">28,880、29,650、30,410、31,180、31,950、32,710、33,480、34,240、35,010、35,780、36,540、37,310、38,070、38,840、39,610、40,370、41,140、41,900、42,670、43,440</td><td data-l="114 年專業加給">24,940</td><td data-l="115 年 7 月推算">26,940</td></tr>
+<tr><th>二等士官長</th><td data-l="各級月支俸額">25,050、25,820、26,580、27,350、28,120、28,880、29,650、30,410、31,180、31,950、32,710、33,480、34,240、35,010、35,780、36,540、37,310、38,070、38,840、39,610</td><td data-l="114 年專業加給">23,880</td><td data-l="115 年 7 月推算">25,880</td></tr>
+<tr><th>三等士官長</th><td data-l="各級月支俸額">22,750、23,520、24,290、25,050、25,820、26,580、27,350、28,120、28,880、29,650、30,410、31,180、31,950、32,710、33,480、34,240、35,010、35,780、36,540、37,310</td><td data-l="114 年專業加給">21,720</td><td data-l="115 年 7 月推算">23,720</td></tr>
+<tr><th>上士</th><td data-l="各級月支俸額">21,220、21,990、22,750、23,520、24,290、25,050、25,820、26,580、27,350、28,120、28,880、29,650</td><td data-l="114 年專業加給">20,480</td><td data-l="115 年 7 月推算">22,480</td></tr>
+<tr><th>中士</th><td data-l="各級月支俸額">17,390、18,160、18,920、19,690、20,460、21,220、21,990、22,750、23,520、24,290、25,050、25,820</td><td data-l="114 年專業加給">20,420</td><td data-l="115 年 7 月推算">22,420</td></tr>
+<tr><th>下士</th><td data-l="各級月支俸額">13,380、13,920、14,460、15,000、15,540、16,090、16,630、17,390、18,160、18,920、19,690、20,460</td><td data-l="114 年專業加給">20,340</td><td data-l="115 年 7 月推算">22,340</td></tr>
+<tr><th>上等兵</th><td data-l="各級月支俸額">12,540、13,380、13,920、14,460、15,000、15,540</td><td data-l="114 年專業加給">18,310</td><td data-l="115 年 7 月推算">20,310</td></tr>
+<tr><th>一等兵</th><td data-l="各級月支俸額">11,710</td><td data-l="114 年專業加給">17,290</td><td data-l="115 年 7 月推算">19,290</td></tr>
+<tr><th>二等兵</th><td data-l="各級月支俸額">10,870</td><td data-l="114 年專業加給">16,280</td><td data-l="115 年 7 月推算">18,280</td></tr></tbody></table></details></div></section>
 
 <section id="pay"><div class="in"><h2>調薪 4% 還沒有定案</h2>
 <table class="stack"><thead><tr><th>項目</th><th>目前狀態</th><th>生效日</th><th>發放時間</th></tr></thead><tbody>
@@ -107,8 +191,8 @@ footer{background:var(--blue);color:#fff;padding-block:28px}footer p{margin:0 0 
 
 <section id="todo"><div class="in"><h2>尚未查證與整理中</h2><div class="cols"><div><h3>尚未查證</h3><ul>
 <li>指標數和平均薪額年數取自 106 年官方重點表，現行附表一、附表二的 PDF 還沒有核對。</li>
-<li>請長假遭扣薪時，平均薪額如何計算。</li><li>屏東縣 116 年退休申請時程與名額。</li><li>116 年原住民教師自願退休的適用年齡。</li><li>薪額表和學術研究加給表讀自學校轉載的附件，還沒有對過人事行政總處原檔。</li></ul></div>
-<div><h3>整理中，之後加入</h3><ul><li>公務人員與軍人薪資等級表</li><li>完整待遇一覽表</li><li>偏遠地區久任獎金</li><li>國民小學類型一覽表</li></ul></div></div></div></section>
+<li>請長假遭扣薪時，平均薪額如何計算。</li><li>屏東縣 116 年退休申請時程與名額。</li><li>115 年 7 月起的軍人專業加給表，以及國中小主管加給。</li><li>116 年原住民教師自願退休的適用年齡。</li><li>薪額表和學術研究加給表讀自學校轉載的附件，還沒有對過人事行政總處原檔。</li></ul></div>
+<div><h3>整理中，之後加入</h3><ul><li>完整待遇一覽表（導師、特教、主管與地域加給）</li><li>偏遠地區久任獎金</li><li>國民小學類型一覽表</li></ul></div></div></div></section>
 
 <section id="src"><div class="in"><h2>來源</h2><p>全部來源的查核日期：116 年 1 月 2 日。法條以網頁擷取方式閱讀，引用前請以原文為準。</p><ol>
 <li id="s1"><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150049">公立學校教職員退休資遣撫卹條例</a>（114 年 12 月 26 日修正）</li>
@@ -128,9 +212,13 @@ footer{background:var(--blue);color:#fff;padding-block:28px}footer p{margin:0 0 
 <li id="s15"><a href="https://www.ey.gov.tw/File/54B6D2C5AF39EB0C?A=C">行政院人事行政總處：116 年度軍公教員工待遇提升方案</a>（115 年 7 月 2 日，含歷年調幅）</li>
 <li id="s16"><a href="https://www.njps.cyc.edu.tw/modules/tadnews/index.php?nsn=2445">全國軍公教員工待遇支給要點與公立中小學校教育人員學術研究加給表</a>（行政院 115 年 11 月 20 日院授人給字第 11540023221 號函修正，南靖國小轉載）</li>
 <li id="s17"><a href="https://ydes.chc.edu.tw/storage/074739/posts/2380/files/114%E5%B9%B4%E5%AD%B8%E6%A0%A1%E5%85%AC%E6%95%99%E5%BE%85%E9%81%87%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf">114 年中小學校公教待遇一覽表</a>（學校整理，學士以下適用較低一級加給）</li>
-<li id="s18"><a href="https://tc.edu.tw/cms-file/680b578900bda21c56361d6a.pdf">臺中市教育局：教師敘薪法令與常見案例</a>（114 年 4 月 29 日）</li></ol></div></section>
+<li id="s18"><a href="https://tc.edu.tw/cms-file/680b578900bda21c56361d6a.pdf">臺中市教育局：教師敘薪法令與常見案例</a>（114 年 4 月 29 日）</li>
+<li id="s19"><a href="https://www.skyman.url.tw/law-file/L315-39.pdf">導師加給表</a>（法規網站轉載）</li>
+<li id="s20"><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=S0030001">公務人員俸給法</a>；<a href="https://tools.vege.club/civil-servant-salary/">俸點整理頁</a>（民間整理，非官方）</li>
+<li id="s21"><a href="https://www.pnjh.tyc.edu.tw/upfiles/school/board/41973/1745975171_2-376736800A_1140108210_ATTACH3.pdf">現役軍人俸額與專業加給附表</a>（114 年 1 月 1 日起，平鎮國中轉載）</li>
+<li id="s22"><a href="https://www.president.gov.tw/News/39132">總統府新聞：志願役勤務加給</a></li></ol></div></section>
 </main>
-<footer><div class="in"><p>本站整理公開法規與公告，不是官方網站，也不是法律意見。</p><p>更新紀錄：116 年 1 月 2 日 14:33，新增退休方式、退休後所得試算和教師薪資等級表。同日 13:30，第一版上線。</p></div></footer>
+<footer><div class="in"><p>本站整理公開法規與公告，不是官方網站，也不是法律意見。</p><p>更新紀錄：116 年 1 月 2 日 14:35，新增公務人員與軍人薪資等級表。同日 14:33，新增退休方式、退休後所得試算和教師薪資等級表。同日 13:30，第一版上線。</p></div></footer>
 <script>{
 const $=i=>document.getElementById(i);
 const R={t:{start:58,min:55,idx:85,law:'條例第 18 條'},c:{start:65,min:60,idx:91,law:'退撫法第 17 條'}};
