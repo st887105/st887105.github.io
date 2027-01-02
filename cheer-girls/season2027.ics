@@ -814,4 +814,36 @@ DESCRIPTION:17:00 開賽。Fubon Angels 個人班表及簽名合照待官
  方確認。
 URL:https://pleagueofficial.com/game/770
 END:VEVENT
+BEGIN:VEVENT
+UID:season27-plg-738@st887105.github.io
+DTSTAMP:20270102T003000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜方舟開運季・洋基工程方舟 vs 
+ 臺北富邦勇士
+LOCATION:新竹市立體育館
+DESCRIPTION:17:00 開賽，中場演出為朴淡備。在商品部購買指
+ 定商品可參加洋基女孩祈願商品簽名會，每場限 30 人。
+ 簽名成員及個人合照未公告。現場購票屬羊者 7 折，新
+ 竹縣市民、軍警消及學生憑證 9 折，售至第三節結束或
+ 售完為止。
+URL:https://pleagueofficial.com/news-detail/916
+END:VEVENT
+BEGIN:VEVENT
+UID:season27-plg-739@st887105.github.io
+DTSTAMP:20270102T003000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:【賽程已確認】PLG｜方舟開運季・洋基工程方舟 vs 
+ 台鋼獵鷹
+LOCATION:新竹市立體育館
+DESCRIPTION:17:00 開賽，中場演出為芮妮、小美、語安、咩咩
+ 。在商品部購買指定商品可參加洋基女孩祈願商品簽名
+ 會，每場限 30 人。簽名成員及個人合照未公告。現場購
+ 票屬羊者 7 折，新竹縣市民、軍警消及學生憑證 9 折，
+ 售至第三節結束或售完為止。
+URL:https://pleagueofficial.com/news-detail/916
+END:VEVENT
 END:VCALENDAR
